@@ -118,6 +118,7 @@ input:-webkit-autofill:focus {
 
 /* =========== */
 /* TYPOGRAPHY */
+/* =========== */
 
 h1,
 h2,
@@ -126,4 +127,28 @@ h4,
 h5,
 h6 {
 	font-family: var(--f-oswald);
+}
+
+h1,
+h2 {
+	text-transform: uppercase;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+h1 {
+	/* TODO: Change to clamp later */
+	font-size: 20rem;
+}
+
+h2 {
+	font-size: 4.8rem;
+
+	&::before {
+		content: '— ';
+	}
+
+	&::after {
+		content: ' ×';
+	}
 }

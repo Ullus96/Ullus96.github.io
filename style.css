@@ -2,7 +2,16 @@
 	--color-light: rgb(237, 237, 237);
 	--color-dark: rgb(9, 9, 7);
 	--color-neon: rgb(208, 255, 0);
+	--color-gray-dark: hsl(60, 2%, 25%);
+	--color-gray-light: hsl(60, 0%, 52%);
+
+	--f-fira: 'Fira Code', monospace;
+	--f-oswald: 'Oswald', sans-serif;
+	--f-golos: 'Golos Text', sans-serif;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Golos+Text:wght@400..900&family=Oswald:wght@200..700&display=swap');
+
 /* ====== */
 /* RESETS */
 /* ====== */
@@ -21,18 +30,18 @@ html {
 }
 
 body {
-	font-family: 'Roboto', sans-serif;
+	font-family: var(--f-golos);
 	font-weight: 400;
 	line-height: 140%;
-	font-size: 1.6rem;
+	font-size: 1.8rem;
 	background-color: var(--color-dark);
 	color: var(--color-light);
 }
 
 .container {
-	max-width: 80rem;
-	margin: 6rem auto 0;
-	padding: 0 2rem;
+	max-width: calc(144rem + 4rem);
+	margin: 0 auto;
+	padding: 6rem 2rem 0rem;
 }
 
 h1,
@@ -107,4 +116,14 @@ input:-webkit-autofill:focus {
 	transition: background-color 5000s ease-in-out 0s;
 }
 
-/* =============================== */
+/* =========== */
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--f-oswald);
+}

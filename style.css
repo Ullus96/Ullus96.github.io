@@ -321,3 +321,74 @@ h2 {
 	font-size: 1.6rem;
 	color: var(--color-gray-dark);
 }
+
+/* ========== */
+/* TECH_STACK */
+/* ========== */
+.main__wrapper {
+	background: var(--color-light);
+	color: var(--color-dark);
+}
+
+.tech__container {
+	padding-top: 6rem;
+	/* TODO: remove */
+	padding-bottom: 6rem;
+}
+
+.tech__title-line {
+	display: flex;
+	justify-content: space-between;
+}
+
+.tech__skills-list {
+	margin-top: 4rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.tech__skill-line {
+	display: flex;
+	gap: 2rem;
+}
+
+.tech__skill-line--title {
+	text-transform: uppercase;
+	font-weight: 700;
+}
+
+/* =========== */
+/* UI_ELEMENTS */
+/* =========== */
+.printer {
+	display: flex;
+	align-items: stretch;
+	width: var(--ui-right-header-col-width);
+	height: 1.2rem;
+	--printer-black: var(--color-dark);
+	--printer-cyan: #058ecc;
+	--printer-magenta: #c6056a;
+	--printer-yellow: #f7e815;
+	--printer-white: var(--color-light);
+}
+
+.printer__element {
+	flex: 1 1 auto;
+}
+
+.printer__element--black {
+	background-color: var(--printer-black);
+}
+.printer__element--white {
+	background-color: var(--printer-white);
+}
+.printer__element--cyan {
+	background-color: var(--printer-cyan);
+}
+.printer__element--magenta {
+	background-color: var(--printer-magenta);
+}
+.printer__element--yellow {
+	background-color: var(--printer-yellow);
+}

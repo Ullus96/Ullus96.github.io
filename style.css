@@ -8,6 +8,8 @@
 	--f-fira: 'Fira Code', monospace;
 	--f-oswald: 'Oswald', sans-serif;
 	--f-golos: 'Golos Text', sans-serif;
+
+	--ui-border-gray-dark: 1px solid var(--color-gray-dark);
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Golos+Text:wght@400..900&family=Oswald:wght@200..700&display=swap');
@@ -151,4 +153,100 @@ h2 {
 	&::after {
 		content: ' ×';
 	}
+}
+
+/* ====== */
+/* HEADER */
+/* ====== */
+
+.header {
+	border-bottom: var(--ui-border-gray-dark);
+}
+
+.header__container {
+	display: flex;
+	max-width: calc(144rem + 4rem);
+	margin: 0 auto;
+	padding: 0 2rem;
+	align-items: stretch;
+}
+
+.header__logo-container {
+	display: flex;
+	align-items: center;
+	border-left: var(--ui-border-gray-dark);
+	border-right: var(--ui-border-gray-dark);
+	padding: 0 2.4rem;
+}
+
+.header__logo {
+	height: 4.4rem;
+}
+
+.nav {
+	display: flex;
+	flex: 1 1 auto;
+	justify-content: center;
+	align-items: stretch;
+}
+
+.nav__list {
+	display: flex;
+	gap: 4.8rem;
+	justify-content: center;
+	align-items: stretch;
+}
+
+.nav__item {
+	height: 100%;
+	display: grid;
+	align-content: center;
+}
+
+.nav__link {
+	font-family: var(--f-oswald);
+	font-weight: 400;
+	font-size: 2.4rem;
+	text-transform: uppercase;
+	padding: 2.4rem 1.2rem;
+
+	&::before {
+		content: '× ';
+	}
+
+	&:hover {
+		color: var(--color-neon);
+	}
+}
+
+.header__extra {
+	border-left: var(--ui-border-gray-dark);
+	padding-left: 1.2rem;
+	display: flex;
+	flex: 0 0 22rem;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.6rem;
+}
+
+.header__translate-btn {
+	display: flex;
+	gap: 0.4rem;
+	padding: 0.8rem 1.2rem;
+
+	&:hover {
+		color: var(--color-neon);
+
+		& .header__btn-icon {
+			color: var(--color-neon);
+		}
+	}
+}
+
+.header__btn-icon {
+	height: 2.4rem;
+}
+
+.header__bar-code {
+	height: 3.6rem;
 }

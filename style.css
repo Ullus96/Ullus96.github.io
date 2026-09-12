@@ -10,6 +10,7 @@
 	--f-golos: 'Golos Text', sans-serif;
 
 	--ui-border-gray-dark: 1px solid var(--color-gray-dark);
+	--ui-right-header-col-width: 22rem;
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Golos+Text:wght@400..900&family=Oswald:wght@200..700&display=swap');
@@ -43,7 +44,7 @@ body {
 .container {
 	max-width: calc(144rem + 4rem);
 	margin: 0 auto;
-	padding: 6rem 2rem 0rem;
+	padding: 0 2rem;
 }
 
 h1,
@@ -139,8 +140,7 @@ h2 {
 }
 
 h1 {
-	/* TODO: Change to clamp later */
-	font-size: 20rem;
+	font-size: clamp(2.5rem, 9.5vw + 2rem, 20rem);
 }
 
 h2 {
@@ -221,9 +221,9 @@ h2 {
 
 .header__extra {
 	border-left: var(--ui-border-gray-dark);
-	padding-left: 1.2rem;
+	padding: 0 1.2rem;
 	display: flex;
-	flex: 0 0 22rem;
+	flex: 0 0 var(--ui-right-header-col-width);
 	align-items: center;
 	justify-content: space-between;
 	gap: 1.6rem;
@@ -249,4 +249,75 @@ h2 {
 
 .header__bar-code {
 	height: 3.6rem;
+}
+
+/* ==== */
+/* HERO */
+/* ==== */
+.hero {
+	display: flex;
+}
+
+.hero__main-container {
+	flex: 1 1 auto;
+	padding: 6rem 0 0;
+	border-left: var(--ui-border-gray-dark);
+	border-bottom: var(--ui-border-gray-dark);
+}
+
+.hero__title-row--first {
+	display: block;
+	width: 100%;
+	padding: 0 2.4rem 1rem 2.4rem;
+	border-bottom: var(--ui-border-gray-dark);
+}
+
+.hero__title-row--second {
+	text-align: right;
+	display: block;
+	width: 100%;
+	padding: 3rem 2.4rem 1rem 2.4rem;
+	border-bottom: var(--ui-border-gray-dark);
+
+	&::before {
+		content: '×\00A0';
+	}
+}
+
+.hero__about {
+	padding: 6rem 2.4rem;
+}
+
+.hero__line span {
+	color: var(--color-neon);
+	font-weight: 700;
+}
+
+.hero__extra {
+	position: relative;
+	display: flex;
+	align-items: end;
+	padding-bottom: 6rem;
+	padding-right: 2rem;
+	border-left: var(--ui-border-gray-dark);
+	border-right: var(--ui-border-gray-dark);
+	border-bottom: var(--ui-border-gray-dark);
+	flex: 0 0 var(--ui-right-header-col-width);
+}
+
+.hero__logo {
+	margin: 0 auto;
+	height: 10rem;
+}
+
+.hero__decorative-text {
+	position: absolute;
+	writing-mode: vertical-rl;
+	text-orientation: mixed;
+	transform: rotateZ(-180deg);
+	right: 0.6rem;
+	bottom: 6rem;
+	font-family: var(--f-fira);
+	font-size: 1.6rem;
+	color: var(--color-gray-dark);
 }

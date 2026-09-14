@@ -20,13 +20,17 @@
 				<nav class="nav">
 					<ul class="nav__list">
 						<li class="nav__item">
-							<a href="#about" class="nav__link">About</a>
+							<a href="#about" class="nav__link" data-i18n="nav.about">About</a>
 						</li>
 						<li class="nav__item">
-							<a href="#projects" class="nav__link">Projects</a>
+							<a href="#projects" class="nav__link" data-i18n="nav.projects"
+								>Projects</a
+							>
 						</li>
 						<li class="nav__item">
-							<a href="#contact" class="nav__link">Contact</a>
+							<a href="#contact" class="nav__link" data-i18n="nav.contact"
+								>Contact</a
+							>
 						</li>
 					</ul>
 				</nav>
@@ -74,13 +78,17 @@
 					>
 				</h1>
 				<div class="hero__about" id="about">
-					<p class="hero__line">Я <span>Никита</span>.</p>
-					<p class="hero__line">
+					<p class="hero__line" data-i18n="about.name">
+						Я <span>Никита</span>.
+					</p>
+					<p class="hero__line" data-i18n="about.exp">
 						У меня более <span>5 лет</span> опыта в web-разработке, из них
 						<span>1 год</span>
 						- коммерческий.
 					</p>
-					<p class="hero__line">Специализируюсь на Vue 3, TypeScript и SCSS.</p>
+					<p class="hero__line" data-i18n="about.stack">
+						Специализируюсь на Vue 3, TypeScript и SCSS.
+					</p>
 				</div>
 			</div>
 
@@ -97,7 +105,7 @@
 		<main class="main__wrapper">
 			<section class="container tech__container">
 				<div class="tech__title-line">
-					<h2>Tech_Stack</h2>
+					<h2 data-i18n="tech.title">Tech_Stack</h2>
 					<div class="printer">
 						<div class="printer__element printer__element--black"></div>
 						<div class="printer__element printer__element--cyan"></div>
@@ -108,26 +116,36 @@
 
 				<ul class="tech__skills-list">
 					<li class="tech__skill-line">
-						<span class="tech__skill-line--title">Core skills</span>
-						<span class="tech__skill-line--items"
+						<span class="tech__skill-line--title" data-i18n="tech.core.title"
+							>Core skills</span
+						>
+						<span class="tech__skill-line--items" data-i18n="tech.core.list"
 							>Vue 3 Composition API, TypeScript (TS), Javascript (JS, ES6+),
-							HTML, CSS, SCSS, GSAP, Jest</span
+							REST API, HTML, CSS, SCSS, GSAP, Jest, Node.js</span
 						>
 					</li>
 					<li class="tech__skill-line">
-						<span class="tech__skill-line--title">State & Architecture</span>
-						<span class="tech__skill-line--items">VueX, Pinia, Vue Router</span>
-					</li>
-					<li class="tech__skill-line">
-						<span class="tech__skill-line--title">UI & Styling</span>
-						<span class="tech__skill-line--items"
-							>Tailwind CSS, Vuetify, Shadcn-vue</span
+						<span class="tech__skill-line--title" data-i18n="tech.libs.title"
+							>State & Architecture</span
+						>
+						<span class="tech__skill-line--items" data-i18n="tech.libs.list"
+							>VueX, Pinia, Vue Router</span
 						>
 					</li>
 					<li class="tech__skill-line">
-						<span class="tech__skill-line--title">Environment & Tools</span>
-						<span class="tech__skill-line--items"
-							>Git, Vite, Figma, Node.js, Docker, Photoshop, Tilda</span
+						<span class="tech__skill-line--title" data-i18n="tech.style.title"
+							>UI & Styling</span
+						>
+						<span class="tech__skill-line--items" data-i18n="tech.style.list"
+							>BEM, Tailwind CSS, Vuetify, Shadcn-vue</span
+						>
+					</li>
+					<li class="tech__skill-line">
+						<span class="tech__skill-line--title" data-i18n="tech.tools.title"
+							>Environment & Tools</span
+						>
+						<span class="tech__skill-line--items" data-i18n="tech.tools.list"
+							>Git, Vite, Figma, Docker, Photoshop, Tilda</span
 						>
 					</li>
 				</ul>
@@ -135,7 +153,7 @@
 
 			<section class="container projects__container">
 				<div class="projects__title-line">
-					<h2 id="projects">Projects</h2>
+					<h2 id="projects" data-i18n="proj.title">Projects</h2>
 					<img
 						class="projects__title-checkers"
 						src="./assets/checkers.svg"
@@ -154,29 +172,42 @@
 						<div class="projects__left-col-main">
 							<ul class="projects__list">
 								<li class="projects__item">
-									<button class="btn projects__item-btn">
+									<button
+										class="btn projects__item-btn"
+										data-i18n="proj.fleet.title"
+									>
 										Fleet Management SPA
 									</button>
 								</li>
 								<li class="projects__item">
 									<button
 										class="btn projects__item-btn projects__item-btn--active"
+										data-i18n="proj.enlisted.title"
 									>
 										Enlisted Stats
 									</button>
 								</li>
 								<li class="projects__item">
-									<button class="btn projects__item-btn">
+									<button
+										class="btn projects__item-btn"
+										data-i18n="proj.pf.title"
+									>
 										Pathfinder 2e Combat Tracker
 									</button>
 								</li>
 								<li class="projects__item">
-									<button class="btn projects__item-btn">
+									<button
+										class="btn projects__item-btn"
+										data-i18n="proj.odesskino.title"
+									>
 										Cinema Schedule Generator
 									</button>
 								</li>
 								<li class="projects__item">
-									<button class="btn projects__item-btn">
+									<button
+										class="btn projects__item-btn"
+										data-i18n="proj.habitica.title"
+									>
 										Habitica Timeliner
 									</button>
 								</li>
@@ -194,7 +225,7 @@
 					<div class="projects__right-col">
 						<div class="projects__right-col-header">
 							<div class="projects__breadcrumbs">
-								<span class="projects__breadcrumbs-path">Projects ></span>
+								<span class="projects__breadcrumbs-path">projects ></span>
 								<h3 class="projects__breadcrumbs-project">Enlisted Stats</h3>
 							</div>
 							<div class="projects__tech-stack-wrapper">
@@ -210,7 +241,12 @@
 								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
 							</div>
 							<div class="projects__summary">
-								<h4 class="projects__summary-title">OVERVIEW</h4>
+								<h4
+									class="projects__summary-title"
+									data-i18n="proj.sum.title-overview"
+								>
+									OVERVIEW
+								</h4>
 								<div
 									class="projects__summary-text-container"
 									id="overview-container"
@@ -225,6 +261,7 @@
 								</div>
 								<h4
 									class="projects__summary-title projects__summary-title--features"
+									data-i18n="proj.sum.title-features"
 								>
 									FEATURES
 								</h4>
@@ -250,11 +287,17 @@
 								</div>
 
 								<div class="projects__buttons-group">
-									<button class="btn btn-primary btn--tall">
+									<button
+										class="btn btn-primary btn--tall"
+										data-i18n="proj.open-website"
+									>
 										Open Website
 									</button>
 									<button class="btn btn-secondary btn--tall">GitHub</button>
-									<button class="btn btn-secondary btn--tall">
+									<button
+										class="btn btn-secondary btn--tall"
+										data-i18n="proj.download-csv"
+									>
 										Download example .csv
 									</button>
 								</div>
@@ -308,7 +351,7 @@
 
 		<section class="container contact__container">
 			<div class="contact__title-line title-line">
-				<h2 id="contact">Socials</h2>
+				<h2 id="contact" data-i18n="soc.title">Socials</h2>
 				<div class="printer">
 					<div class="printer__element printer__element--white"></div>
 					<div class="printer__element printer__element--cyan"></div>
@@ -320,7 +363,9 @@
 			<div class="contact__wrapper">
 				<div class="contact__left-col">
 					<div class="contact__content">
-						<h3 class="contact__links-title">Quick Contact Links</h3>
+						<h3 class="contact__links-title" data-i18n="soc.links-title">
+							Quick Contact Links
+						</h3>
 						<div class="contact__cards-wrapper">
 							<div class="contact__card">
 								<img
@@ -334,6 +379,7 @@
 										data-to="tg"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										data-i18n="soc.btn.write"
 										>[НАПИСАТЬ]</a
 									>
 								</div>
@@ -346,11 +392,12 @@
 									class="contact__card-logo"
 								/>
 								<div class="contact__card-text">
-									<p>[hh.ru Resume] > Profile</p>
+									<p data-i18n="soc.card.hh">[hh.ru Resume] > Profile</p>
 									<a
 										data-to="hh"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										data-i18n="soc.btn.open"
 										>[ОТКРЫТЬ]</a
 									>
 								</div>
@@ -368,6 +415,7 @@
 										data-to="github"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										data-i18n="soc.btn.open"
 										>[ОТКРЫТЬ]</a
 									>
 								</div>
@@ -385,6 +433,7 @@
 										data-to="email"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										data-i18n="soc.btn.copy"
 										>[СКОПИРОВАТЬ]</a
 									>
 								</div>
@@ -395,16 +444,32 @@
 
 				<div class="contact__ticket">
 					<div class="contact__ticket-title">
-						<p class="contact__ticket-to">КОМУ: РЕКРУТЕРУ</p>
+						<p class="contact__ticket-to" data-i18n="soc.ticket.to">
+							КОМУ: РЕКРУТЕРУ
+						</p>
 					</div>
 					<div class="contact__ticket-text">
 						<p class="contact__ticket-text-row">
-							<span class="contact__ticket-text-left">Состояние:</span>
-							<span class="contact__ticket-text-right">Доступен к найму</span>
+							<span
+								class="contact__ticket-text-left"
+								data-i18n="soc.ticket.status.title"
+								>Состояние:</span
+							>
+							<span
+								class="contact__ticket-text-right"
+								data-i18n="soc.ticket.status.desc"
+								>Доступен к найму</span
+							>
 						</p>
 						<p class="contact__ticket-text-row">
-							<span class="contact__ticket-text-left">Локация:</span>
-							<span class="contact__ticket-text-right"
+							<span
+								class="contact__ticket-text-left"
+								data-i18n="soc.ticket.location.title"
+								>Локация:</span
+							>
+							<span
+								class="contact__ticket-text-right"
+								data-i18n="soc.ticket.location.desc"
 								>СПБ / Удаленное трудоустройство</span
 							>
 						</p>
@@ -414,14 +479,19 @@
 							id="pdf"
 							href="#"
 							class="btn btn--tall btn-primary contact__ticket-btn"
+							data-i18n="soc.ticket.download-pdf"
 							>DOWNLOAD_CV // .PDF 2.4MB</a
 						>
 					</div>
 					<div class="contact__ticket-footer">
 						<div class="contact__trail-container">
 							<div class="contact__trail-main">
-								<p class="contact__trail-line">// LOADING ...</p>
-								<p class="contact__trail-line">READY TO TALK</p>
+								<p class="contact__trail-line" data-i18n="soc.ticket.trail-1">
+									// LOADING ...
+								</p>
+								<p class="contact__trail-line" data-i18n="soc.ticket.trail-2">
+									READY TO TALK
+								</p>
 							</div>
 							<img src="./assets/trail.svg" alt="" />
 						</div>

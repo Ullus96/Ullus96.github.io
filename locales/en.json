@@ -1,6 +1,64 @@
 {
+	"nav.about": "About",
+	"nav.projects": "Projects",
+	"nav.contact": "Contact",
+
 	"hero.frontend": "Frontend",
 	"hero.developer": "Developer",
-	"placeholder": "To be changed",
-	"placeholder2": "To be changed 2"
+
+	"about.name": "Hi! I'm <span>Nikita</span>.",
+	"about.exp": "I have over <span>5 years</span> of web development experience, including <span>1 year</span> of commercial experience.",
+	"about.stack": "Specializing in Vue 3, TypeScript, and SCSS.",
+
+	"tech.title": "Tech_Stack",
+	"tech.core.title": "Core Skills",
+	"tech.core.list": "Vue 3 Composition API, TypeScript (TS), Javascript (JS, ES6+), REST API, HTML, CSS, SCSS, GSAP, Jest, Node.js",
+	"tech.libs.title": "Libraries & State Managers",
+	"tech.libs.list": "VueX, Pinia, Vue Router",
+	"tech.style.title": "UI & Styling",
+	"tech.style.list": "BEM, Tailwind CSS, Vuetify, Shadcn-vue",
+	"tech.tools.title": "Environment & Tools",
+	"tech.tools.list": "Git, Vite, Figma, Docker, Photoshop, Tilda",
+
+	"proj.title": "Projects",
+
+	"proj.fleet.title": "Fleet Management SPA",
+	"proj.fleet.overview": "",
+	"proj.fleet.features": "",
+
+	"proj.enlisted.title": "Enlisted Stats",
+	"proj.enlisted.overview": "<p>A service for Enlisted players, featuring an optimal soldier build calculator and an event tracker. Actively used by the U45 esports team to prepare builds for the <a href=\"#\">\"Lords of Le Bre\"</a> tournament (1st place).</p>",
+	"proj.enlisted.features": "<ul><li>Interactive calculator built with Vue 3 Composition API for allocating soldier perks across various classes, with build saving capability.</li><li>Public showcase of user builds featuring a rating system and Firestore database storage.</li><li>In-game event tracker with missed days tracking and reward recalculation.</li></ul>",
+
+	"proj.pf.title": "Pathfinder 2e Combat Tracker",
+	"proj.pf.overview": "",
+	"proj.pf.features": "",
+
+	"proj.odesskino.title": "Cinema Schedule Generator",
+	"proj.odesskino.overview": "",
+	"proj.odesskino.features": "",
+
+	"proj.habitica.title": "Habitica Timeliner",
+	"proj.habitica.overview": "",
+	"proj.habitica.features": "",
+
+	"proj.sum.title-overview": "OVERVIEW",
+	"proj.sum.title-features": "FEATURES",
+	"proj.open-website": "Open Website",
+	"proj.download-csv": "Download example .csv",
+
+	"soc.title": "Socials",
+	"soc.links-title": "Quick Contact Links",
+	"soc.card.hh": "[hh.ru Resume] > Profile",
+	"soc.btn.write": "[MESSAGE]",
+	"soc.btn.open": "[OPEN]",
+	"soc.btn.copy": "[COPY]",
+	"soc.ticket.to": "TO: HR_SPECIALIST",
+	"soc.ticket.status.title": "Status:",
+	"soc.ticket.status.desc": "Available for hire",
+	"soc.ticket.location.title": "Location:",
+	"soc.ticket.location.desc": "SPb / Remote",
+	"soc.ticket.download-pdf": "DOWNLOAD_CV // .PDF 2.4MB",
+	"soc.ticket.trail-1": "// LOADING ...",
+	"soc.ticket.trail-2": "READY TO TALK"
 }

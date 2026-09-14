@@ -5,12 +5,16 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 	const btn = document.getElementById('lang-toggle');
 	const btnText = document.getElementById('lang-switch-to');
+	if (btnText) {
+		const current = localStorage.getItem('app_lang') || 'ru';
+		btnText.textContent = current.toUpperCase();
+	}
+
 	if (btn) {
 		btn.addEventListener('click', async () => {
 			const current = localStorage.getItem('app_lang') || 'ru';
 			const next = current === 'ru' ? 'en' : 'ru';
 			await setLanguage(next);
-			console.log(btn);
 			btnText.textContent = current.toUpperCase();
 		});
 	}

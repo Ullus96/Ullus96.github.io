@@ -1,6 +1,64 @@
 {
+	"nav.about": "Обо мне",
+	"nav.projects": "Проекты",
+	"nav.contact": "Связаться",
+
 	"hero.frontend": "Frontend",
-	"hero.developer": "Разработчик",
-	"placeholder": "Тут что-то будет",
-	"placeholder2": "Тут что-то будет 2"
+	"hero.developer": "Developer",
+
+	"about.name": "Я <span>Никита</span>.",
+	"about.exp": "У меня более <span>5 лет</span> опыта в web-разработке, из них <span>1 год</span> - коммерческий.",
+	"about.stack": "Специализируюсь на Vue 3, TypeScript и SCSS.",
+
+	"tech.title": "Навыки",
+	"tech.core.title": "Базовые навыки",
+	"tech.core.list": "Vue 3 Composition API, TypeScript (TS), Javascript (JS, ES6+), REST API, HTML, CSS, SCSS, GSAP, Jest, Node.js",
+	"tech.libs.title": "Библиотеки & State менеджеры",
+	"tech.libs.list": "VueX, Pinia, Vue Router",
+	"tech.style.title": "UI & Стилизация",
+	"tech.style.list": "BEM, Tailwind CSS, Vuetify, Shadcn-vue",
+	"tech.tools.title": "Инструменты",
+	"tech.tools.list": "Git, Vite, Figma, Docker, Photoshop, Tilda",
+
+	"proj.title": "Проекты",
+
+	"proj.fleet.title": "Fleet Management SPA",
+	"proj.fleet.overview": "",
+	"proj.fleet.features": "",
+
+	"proj.enlisted.title": "Enlisted Stats",
+	"proj.enlisted.overview": "<p>Сервис для игроков Enlisted, включающий калькулятор оптимальных билдов солдат и трекер событий. Активно использовался киберспортивной командой U45 при подготовке билдов к турниру <a href=\"#\">«Lords of Le Bre»</a> (1-е место).</p>",
+	"proj.enlisted.features": "<ul><li>Интерактивный калькулятор на Vue 3 Composition API для распределения навыков разных классов солдат, с возможностью последующего сохранения.</li><li>Публичный каталог пользовательских билдов с системой оценок и хранением данных в базе данных Firestore.</li><li>Трекер игровых событий с отслеживанием пропущенных дней и перерасчетом наград.</li></ul>",
+
+	"proj.pf.title": "Трекер боя для Pathfinder 2e",
+	"proj.pf.overview": "",
+	"proj.pf.features": "",
+
+	"proj.odesskino.title": "Генератор афиши для Дома Культуры",
+	"proj.odesskino.overview": "",
+	"proj.odesskino.features": "",
+
+	"proj.habitica.title": "Habitica Timeliner",
+	"proj.habitica.overview": "",
+	"proj.habitica.features": "",
+
+	"proj.sum.title-overview": "ОБЗОР",
+	"proj.sum.title-features": "ВОЗМОЖНОСТИ",
+	"proj.open-website": "Открыть сайт",
+	"proj.download-csv": "Скачать пример .csv",
+
+	"soc.title": "Контакты",
+	"soc.links-title": "Быстрая связь",
+	"soc.card.hh": "[Резюме hh.ru] > Профиль",
+	"soc.btn.write": "[НАПИСАТЬ]",
+	"soc.btn.open": "[ОТКРЫТЬ]",
+	"soc.btn.copy": "[СКОПИРОВАТЬ]",
+	"soc.ticket.to": "КОМУ: РЕКРУТЕРУ",
+	"soc.ticket.status.title": "Статус:",
+	"soc.ticket.status.desc": "Открыт к предложениям",
+	"soc.ticket.location.title": "Локация:",
+	"soc.ticket.location.desc": "СПб / Удаленка",
+	"soc.ticket.download-pdf": "СКАЧАТЬ_CV // .PDF 2.4MB",
+	"soc.ticket.trail-1": "// ЗАГРУЗКА ...",
+	"soc.ticket.trail-2": "ГОТОВ К ДИАЛОГУ"
 }

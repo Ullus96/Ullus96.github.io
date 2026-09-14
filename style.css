@@ -172,16 +172,14 @@ h2 {
 	border: 1px solid var(--color-dark);
 	color: var(--color-light);
 
-	/* TODO: переписать все hover на медиа-запросы,
-	чтобы hover был только у мыши */
-	/* TODO: active-стейты всем кликабельным
-	элементам прописать */
-	&:hover {
-		background-color: color-mix(
-			in srgb,
-			var(--color-dark) 100%,
-			var(--color-light) 8%
-		);
+	@media (hover: hover) {
+		&:hover {
+			background-color: color-mix(
+				in srgb,
+				var(--color-dark) 100%,
+				var(--color-light) 8%
+			);
+		}
 	}
 
 	&:focus-visible {
@@ -207,12 +205,14 @@ h2 {
 	border: 1px solid var(--color-dark);
 	color: var(--color-dark);
 
-	&:hover {
-		background-color: color-mix(
-			in srgb,
-			var(--color-light) 100%,
-			var(--color-dark) 8%
-		);
+	@media (hover: hover) {
+		&:hover {
+			background-color: color-mix(
+				in srgb,
+				var(--color-light) 100%,
+				var(--color-dark) 8%
+			);
+		}
 	}
 
 	&:focus-visible {
@@ -306,8 +306,10 @@ h2 {
 		content: '× ';
 	}
 
-	&:hover {
-		color: var(--color-neon);
+	@media (hover: hover) {
+		&:hover {
+			color: var(--color-neon);
+		}
 	}
 
 	&:focus-visible {
@@ -331,11 +333,13 @@ h2 {
 	gap: 0.4rem;
 	padding: 0.8rem 1.2rem;
 
-	&:hover {
-		color: var(--color-neon);
-
-		& .header__btn-icon {
+	@media (hover: hover) {
+		&:hover {
 			color: var(--color-neon);
+
+			& .header__btn-icon {
+				color: var(--color-neon);
+			}
 		}
 	}
 
@@ -521,12 +525,14 @@ h2 {
 	width: 100%;
 	text-align: start;
 
-	&:hover {
-		background-color: color-mix(
-			in srgb,
-			var(--color-light) 100%,
-			var(--color-dark) 8%
-		);
+	@media (hover: hover) {
+		&:hover {
+			background-color: color-mix(
+				in srgb,
+				var(--color-light) 100%,
+				var(--color-dark) 8%
+			);
+		}
 	}
 
 	&:focus-visible {
@@ -551,12 +557,14 @@ h2 {
 	background-color: var(--color-dark);
 	color: var(--color-light);
 
-	&:hover {
-		background-color: color-mix(
-			in srgb,
-			var(--color-dark) 100%,
-			var(--color-light) 8%
-		);
+	@media (hover: hover) {
+		&:hover {
+			background-color: color-mix(
+				in srgb,
+				var(--color-dark) 100%,
+				var(--color-light) 8%
+			);
+		}
 	}
 
 	&:focus-visible {

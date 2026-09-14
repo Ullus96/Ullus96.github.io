@@ -192,6 +192,14 @@ h2 {
 		);
 		outline: 1px solid var(--color-dark);
 	}
+
+	&:active {
+		background-color: color-mix(
+			in srgb,
+			var(--color-dark) 100%,
+			var(--color-light) 16%
+		);
+	}
 }
 
 .btn.btn-secondary {
@@ -214,6 +222,14 @@ h2 {
 			var(--color-dark) 12%
 		);
 		outline: 1px solid var(--color-dark);
+	}
+
+	&:active {
+		background-color: color-mix(
+			in srgb,
+			var(--color-light) 100%,
+			var(--color-dark) 16%
+		);
 	}
 }
 
@@ -521,6 +537,14 @@ h2 {
 		);
 		outline: 1px solid var(--color-dark);
 	}
+
+	&:active {
+		background-color: color-mix(
+			in srgb,
+			var(--color-light) 100%,
+			var(--color-dark) 16%
+		);
+	}
 }
 
 .projects__item-btn.projects__item-btn--active {
@@ -542,6 +566,14 @@ h2 {
 			var(--color-light) 12%
 		);
 		outline: 1px solid var(--color-dark);
+	}
+
+	&:active {
+		background-color: color-mix(
+			in srgb,
+			var(--color-dark) 100%,
+			var(--color-light) 16%
+		);
 	}
 }
 
@@ -887,10 +919,6 @@ h2 {
 	height: 4.2rem;
 	background: url(./assets/ornament_footer.svg) repeat-x bottom;
 }
-
-/* TODO: перерисовать орнамент для footer,
-и вставить его сюда через background-image на repeat */
-/* .footer__ornament {} */
 
 /* =========== */
 /* UI_ELEMENTS */

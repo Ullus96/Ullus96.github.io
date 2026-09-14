@@ -20,16 +20,18 @@
 				<nav class="nav">
 					<ul class="nav__list">
 						<li class="nav__item">
-							<a href="#about" class="nav__link" data-i18n="nav.about">About</a>
+							<a href="#about" class="nav__link" data-i18n="nav.about"
+								>Обо мне</a
+							>
 						</li>
 						<li class="nav__item">
 							<a href="#projects" class="nav__link" data-i18n="nav.projects"
-								>Projects</a
+								>Проекты</a
 							>
 						</li>
 						<li class="nav__item">
 							<a href="#contact" class="nav__link" data-i18n="nav.contact"
-								>Contact</a
+								>Связаться</a
 							>
 						</li>
 					</ul>
@@ -52,7 +54,7 @@
 								stroke-linejoin="round"
 							/>
 						</svg>
-						<span id="lang-switch-to">RU</span>
+						<span id="lang-switch-to">EN</span>
 					</button>
 					<img
 						src="./assets/bar-code_light-36h.svg"
@@ -105,7 +107,7 @@
 		<main class="main__wrapper">
 			<section class="container tech__container">
 				<div class="tech__title-line">
-					<h2 data-i18n="tech.title">Tech_Stack</h2>
+					<h2 data-i18n="tech.title">Навыки</h2>
 					<div class="printer">
 						<div class="printer__element printer__element--black"></div>
 						<div class="printer__element printer__element--cyan"></div>
@@ -117,7 +119,7 @@
 				<ul class="tech__skills-list">
 					<li class="tech__skill-line">
 						<span class="tech__skill-line--title" data-i18n="tech.core.title"
-							>Core skills</span
+							>Базовые навыки</span
 						>
 						<span class="tech__skill-line--items" data-i18n="tech.core.list"
 							>Vue 3 Composition API, TypeScript (TS), Javascript (JS, ES6+),
@@ -126,7 +128,7 @@
 					</li>
 					<li class="tech__skill-line">
 						<span class="tech__skill-line--title" data-i18n="tech.libs.title"
-							>State & Architecture</span
+							>Библиотеки & State менеджеры</span
 						>
 						<span class="tech__skill-line--items" data-i18n="tech.libs.list"
 							>VueX, Pinia, Vue Router</span
@@ -134,7 +136,7 @@
 					</li>
 					<li class="tech__skill-line">
 						<span class="tech__skill-line--title" data-i18n="tech.style.title"
-							>UI & Styling</span
+							>UI & Стилизация</span
 						>
 						<span class="tech__skill-line--items" data-i18n="tech.style.list"
 							>BEM, Tailwind CSS, Vuetify, Shadcn-vue</span
@@ -142,7 +144,7 @@
 					</li>
 					<li class="tech__skill-line">
 						<span class="tech__skill-line--title" data-i18n="tech.tools.title"
-							>Environment & Tools</span
+							>Инструменты</span
 						>
 						<span class="tech__skill-line--items" data-i18n="tech.tools.list"
 							>Git, Vite, Figma, Docker, Photoshop, Tilda</span
@@ -153,7 +155,7 @@
 
 			<section class="container projects__container">
 				<div class="projects__title-line">
-					<h2 id="projects" data-i18n="proj.title">Projects</h2>
+					<h2 id="projects" data-i18n="proj.title">Проекты</h2>
 					<img
 						class="projects__title-checkers"
 						src="./assets/checkers.svg"
@@ -192,7 +194,7 @@
 										class="btn projects__item-btn"
 										data-i18n="proj.pf.title"
 									>
-										Pathfinder 2e Combat Tracker
+										Трекер боя для Pathfinder 2e
 									</button>
 								</li>
 								<li class="projects__item">
@@ -200,7 +202,7 @@
 										class="btn projects__item-btn"
 										data-i18n="proj.odesskino.title"
 									>
-										Cinema Schedule Generator
+										Генератор афиши для Дома Культуры
 									</button>
 								</li>
 								<li class="projects__item">
@@ -245,7 +247,7 @@
 									class="projects__summary-title"
 									data-i18n="proj.sum.title-overview"
 								>
-									OVERVIEW
+									ОБЗОР
 								</h4>
 								<div
 									class="projects__summary-text-container"
@@ -263,7 +265,7 @@
 									class="projects__summary-title projects__summary-title--features"
 									data-i18n="proj.sum.title-features"
 								>
-									FEATURES
+									ВОЗМОЖНОСТИ
 								</h4>
 								<div
 									class="projects__summary-text-container"
@@ -291,14 +293,14 @@
 										class="btn btn-primary btn--tall"
 										data-i18n="proj.open-website"
 									>
-										Open Website
+										Открыть сайт
 									</button>
 									<button class="btn btn-secondary btn--tall">GitHub</button>
 									<button
 										class="btn btn-secondary btn--tall"
 										data-i18n="proj.download-csv"
 									>
-										Download example .csv
+										Скачать образец .csv
 									</button>
 								</div>
 							</div>
@@ -351,7 +353,7 @@
 
 		<section class="container contact__container">
 			<div class="contact__title-line title-line">
-				<h2 id="contact" data-i18n="soc.title">Socials</h2>
+				<h2 id="contact" data-i18n="soc.title">Контакты</h2>
 				<div class="printer">
 					<div class="printer__element printer__element--white"></div>
 					<div class="printer__element printer__element--cyan"></div>
@@ -364,7 +366,7 @@
 				<div class="contact__left-col">
 					<div class="contact__content">
 						<h3 class="contact__links-title" data-i18n="soc.links-title">
-							Quick Contact Links
+							Быстрая связь
 						</h3>
 						<div class="contact__cards-wrapper">
 							<div class="contact__card">
@@ -392,7 +394,7 @@
 									class="contact__card-logo"
 								/>
 								<div class="contact__card-text">
-									<p data-i18n="soc.card.hh">[hh.ru Resume] > Profile</p>
+									<p data-i18n="soc.card.hh">[Резюме hh.ru] > Профиль</p>
 									<a
 										data-to="hh"
 										href="#"
@@ -453,12 +455,12 @@
 							<span
 								class="contact__ticket-text-left"
 								data-i18n="soc.ticket.status.title"
-								>Состояние:</span
+								>Статус:</span
 							>
 							<span
 								class="contact__ticket-text-right"
 								data-i18n="soc.ticket.status.desc"
-								>Доступен к найму</span
+								>Открыт к предложениям</span
 							>
 						</p>
 						<p class="contact__ticket-text-row">
@@ -470,7 +472,7 @@
 							<span
 								class="contact__ticket-text-right"
 								data-i18n="soc.ticket.location.desc"
-								>СПБ / Удаленное трудоустройство</span
+								>СПб / Удаленка</span
 							>
 						</p>
 					</div>
@@ -480,17 +482,17 @@
 							href="#"
 							class="btn btn--tall btn-primary contact__ticket-btn"
 							data-i18n="soc.ticket.download-pdf"
-							>DOWNLOAD_CV // .PDF 2.4MB</a
+							>СКАЧАТЬ_CV // .PDF 2.4MB</a
 						>
 					</div>
 					<div class="contact__ticket-footer">
 						<div class="contact__trail-container">
 							<div class="contact__trail-main">
 								<p class="contact__trail-line" data-i18n="soc.ticket.trail-1">
-									// LOADING ...
+									// ЗАГРУЗКА ...
 								</p>
 								<p class="contact__trail-line" data-i18n="soc.ticket.trail-2">
-									READY TO TALK
+									ГОТОВ К ДИАЛОГУ
 								</p>
 							</div>
 							<img src="./assets/trail.svg" alt="" />

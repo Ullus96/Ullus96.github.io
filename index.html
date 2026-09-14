@@ -127,7 +127,7 @@
 
 			<section class="container projects__container">
 				<div class="projects__title-line">
-					<h2>Projects</h2>
+					<h2 id="projects">Projects</h2>
 					<img
 						class="projects__title-checkers"
 						src="./assets/checkers.svg"
@@ -182,7 +182,78 @@
 							</div>
 						</div>
 					</div>
-					<div class="projects__right-col">project > Name</div>
+
+					<div class="projects__right-col">
+						<div class="projects__right-col-header">
+							<div class="projects__breadcrumbs">
+								<span class="projects__breadcrumbs-path">Projects ></span>
+								<h3 class="projects__breadcrumbs-project">Enlisted Stats</h3>
+							</div>
+							<div class="projects__tech-stack-wrapper">
+								<span class="projects__tech-stack"
+									>[Vue 3 // VueX // TypeScript // SCSS // Firestore]</span
+								>
+								<span class="projects__tech-stack-decoration">—</span>
+							</div>
+						</div>
+
+						<div class="projects__right-col-main">
+							<div class="projects__gallery">
+								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
+							</div>
+							<div class="projects__summary">
+								<h4 class="projects__summary-title">Overview</h4>
+								<div
+									class="projects__summary-text-container"
+									id="overview-container"
+								>
+									<p>
+										Сервис для игроков Enlisted, включающий калькулятор
+										оптимальных билдов солдат и трекер событий. Активно
+										использовался киберспортивной командой U45 при подготовке
+										билдов к турниру <a href="#">«Lords of Le Bre»</a> (1-е
+										место).
+									</p>
+								</div>
+								<h4
+									class="projects__summary-title projects__summary-title--features"
+								>
+									Features
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="features-container"
+								>
+									<ul>
+										<li>
+											Интерактивный калькулятор на Vue 3 Composition API для
+											распределения навыков разных классов солдат, с
+											возможностью последующего сохранения.
+										</li>
+										<li>
+											Публичный каталог пользовательских билдов с системой
+											оценок и хранением данных в базе данных Firestore.
+										</li>
+										<li>
+											Трекер игровых событий с отслеживанием пропущенных дней и
+											перерасчетом наград.
+										</li>
+									</ul>
+								</div>
+
+								<div class="projects__buttons-group">
+									<button class="btn btn-primary btn--tall">
+										Open Website
+									</button>
+									<button class="btn btn-secondary btn--tall">GitHub</button>
+									<button class="btn btn-secondary btn--tall">
+										Download example .csv
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="projects__right-col-footer">EQUILIBRIO</div>
+					</div>
 				</div>
 			</section>
 		</main>

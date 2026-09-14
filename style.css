@@ -436,7 +436,7 @@ h2 {
 /* ======== */
 
 .projects__container {
-	padding-top: 6rem;
+	padding: 6rem 0;
 }
 
 .projects__title-line {
@@ -555,6 +555,7 @@ h2 {
 
 .projects__right-col-footer {
 	flex: 0 0 auto;
+	border-top: var(--ui-border-gray-dark);
 }
 
 /* = TABLE RIGHT HEADER = */
@@ -637,6 +638,50 @@ h2 {
 }
 
 /* = TABLE RIGHT FOOTER = */
+.projects__right-col-footer {
+	display: flex;
+	align-items: stretch;
+	justify-content: space-between;
+}
+
+.projects__footer-image-container {
+	padding: 0.8rem 1.2rem;
+	flex: 0 0 auto;
+}
+
+.projects__footer-text-container {
+	padding: 0 2.4rem;
+	flex: 1 1 auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.projects__footer-aztec-triangular,
+.projects__footer-word-container,
+.projects__footer-aztec-symmetrical,
+.projects__footer-uptime-container {
+	border-right: var(--ui-border-gray-dark);
+}
+
+.projects__footer-word {
+	min-width: 12ch;
+	text-align: center;
+	font-size: 2.4rem;
+	color: var(--color-gray-light);
+}
+
+.projects__footer-uptime-container {
+	display: flex;
+	flex-direction: column;
+	gap: -0.4rem;
+	color: var(--color-gray-light);
+}
+
+.projects__footer-uptime-title {
+	font-size: 1.4rem;
+	line-height: 1;
+}
 
 /* =========== */
 /* UI_ELEMENTS */

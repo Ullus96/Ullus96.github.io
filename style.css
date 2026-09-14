@@ -631,6 +631,10 @@ h2 {
 	margin-top: 2rem;
 }
 
+.projects__summary-text-container {
+	margin-top: 0.8rem;
+}
+
 .projects__buttons-group {
 	margin-top: 4rem;
 	display: flex;
@@ -690,7 +694,7 @@ h2 {
 /* CONTACT */
 /* ======= */
 .contact__container {
-	padding: 6rem 0 15rem;
+	padding: 6rem 0 24rem;
 }
 
 .contact__wrapper {
@@ -830,12 +834,44 @@ h2 {
 .contact__ticket-bottom {
 	display: flex;
 	justify-content: space-between;
+	align-items: end;
 }
 
 .contact__ticket-decorative-text {
 	font-size: 1.2rem;
+	line-height: 1;
 	color: var(--color-gray-light);
 }
+
+/* ====== */
+/* FOOTER */
+/* ====== */
+.footer__container {
+	display: flex;
+	justify-content: center;
+}
+
+.footer__year {
+	color: var(--color-gray-dark);
+	font-family: var(--f-fira);
+	font-weight: 700;
+
+	&::before {
+		content: '—\00A0';
+	}
+	&::after {
+		content: '\00A0×';
+	}
+}
+
+.footer__ornament {
+	margin-top: 2rem;
+	height: 5.6rem;
+}
+
+/* TODO: перерисовать орнамент для footer,
+и вставить его сюда через background-image на repeat */
+/* .footer__ornament {} */
 
 /* =========== */
 /* UI_ELEMENTS */

@@ -30,6 +30,7 @@ html {
 	/* 1rem = 10px */
 	font-size: 62.5%;
 	box-sizing: border-box;
+	scroll-behavior: smooth;
 }
 
 body {
@@ -220,8 +221,22 @@ h2 {
 /* HEADER */
 /* ====== */
 
+/* Navigation margins */
+#about {
+	scroll-margin-top: 7.4rem;
+}
+#projects,
+#contact {
+	scroll-margin-top: 9.4rem;
+}
+/* === */
+
 .header {
 	border-bottom: var(--ui-border-gray-dark);
+	position: sticky;
+	top: 0;
+	background-color: var(--color-dark);
+	z-index: 10;
 }
 
 .header__container {

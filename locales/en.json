@@ -3,9 +3,6 @@
 	"nav.projects": "Projects",
 	"nav.contact": "Contact",
 
-	"hero.frontend": "Frontend",
-	"hero.developer": "Developer",
-
 	"about.name": "Hi! I'm <span>Nikita</span>.",
 	"about.exp": "I have over <span>5 years</span> of web development experience, including <span>1 year</span> of commercial experience.",
 	"about.stack": "Specializing in Vue 3, TypeScript, and SCSS.",
@@ -27,7 +24,7 @@
 	"proj.fleet.features": "",
 
 	"proj.enlisted.title": "Enlisted Stats",
-	"proj.enlisted.overview": "<p>A service for Enlisted players, featuring an optimal soldier build calculator and an event tracker. Actively used by the U45 esports team to prepare builds for the <a href=\"#\">\"Lords of Le Bre\"</a> tournament (1st place).</p>",
+	"proj.enlisted.overview": "<p>A service for Enlisted players, featuring an optimal soldier build calculator and an event tracker.</p> <p>Actively used by the U45 esports team to prepare builds for the <a href=\"#\">\"Lords of Le Bre\"</a> tournament (1st place).</p>",
 	"proj.enlisted.features": "<ul><li>Interactive calculator built with Vue 3 Composition API for allocating soldier perks across various classes, with build saving capability.</li><li>Public showcase of user builds featuring a rating system and Firestore database storage.</li><li>In-game event tracker with missed days tracking and reward recalculation.</li></ul>",
 
 	"proj.pf.title": "Pathfinder 2e Combat Tracker",

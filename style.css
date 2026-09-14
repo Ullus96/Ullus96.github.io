@@ -253,6 +253,7 @@ h2 {
 	top: 0;
 	background-color: var(--color-dark);
 	z-index: 10;
+	overflow: hidden;
 }
 
 .header__container {
@@ -269,10 +270,17 @@ h2 {
 	border-left: var(--ui-border-gray-dark);
 	border-right: var(--ui-border-gray-dark);
 	padding: 0 2.4rem;
+	position: relative;
 }
 
 .header__logo {
 	height: 4.4rem;
+}
+
+.header__logo-cross {
+	position: absolute;
+	right: -5px;
+	bottom: -5px;
 }
 
 .nav {
@@ -376,13 +384,27 @@ h2 {
 }
 
 .hero__title-row--first {
+	position: relative;
 	display: block;
 	width: 100%;
 	padding: 0 2.4rem 1rem 2.4rem;
 	border-bottom: var(--ui-border-gray-dark);
 }
 
+.hero__cross-left {
+	position: absolute;
+	left: -5px;
+	bottom: -5px;
+}
+
+.hero__cross-right {
+	position: absolute;
+	right: -5px;
+	bottom: -5px;
+}
+
 .hero__title-row--second {
+	position: relative;
 	text-align: right;
 	display: block;
 	width: 100%;
@@ -413,6 +435,13 @@ h2 {
 	border-right: var(--ui-border-gray-dark);
 	border-bottom: var(--ui-border-gray-dark);
 	flex: 0 0 var(--ui-right-header-col-width);
+}
+
+.hero__cross-extra {
+	position: absolute;
+	transform: rotateZ(180deg);
+	right: -5px;
+	top: -5px;
 }
 
 .hero__logo {
@@ -675,6 +704,10 @@ h2 {
 		margin: initial;
 		padding-left: 1em;
 		list-style: initial;
+	}
+
+	& p {
+		margin-top: 0.6rem;
 	}
 }
 

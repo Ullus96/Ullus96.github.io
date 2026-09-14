@@ -167,7 +167,7 @@ h2 {
 	}
 }
 
-.btn-primary {
+.btn.btn-primary {
 	background-color: var(--color-dark);
 	border: 1px solid var(--color-dark);
 	color: var(--color-light);
@@ -194,7 +194,7 @@ h2 {
 	}
 }
 
-.btn-secondary {
+.btn.btn-secondary {
 	background-color: var(--color-light);
 	border: 1px solid var(--color-dark);
 	color: var(--color-dark);
@@ -452,7 +452,8 @@ h2 {
 /* ======== */
 
 .projects__container {
-	padding: 6rem 0;
+	padding-top: 6rem;
+	padding-bottom: 6rem;
 }
 
 .projects__title-line {
@@ -709,7 +710,8 @@ h2 {
 /* CONTACT */
 /* ======= */
 .contact__container {
-	padding: 6rem 0 24rem;
+	padding-top: 6rem;
+	padding-bottom: 24rem;
 }
 
 .contact__wrapper {
@@ -838,6 +840,7 @@ h2 {
 .contact__trail-main {
 	display: flex;
 	flex-direction: column;
+	justify-content: center;
 	line-height: 1;
 	padding: 0.8rem 4.8rem 0.8rem 1.2rem;
 
@@ -881,7 +884,8 @@ h2 {
 
 .footer__ornament {
 	margin-top: 2rem;
-	height: 5.6rem;
+	height: 4.2rem;
+	background: url(./assets/ornament_footer.svg) repeat-x bottom;
 }
 
 /* TODO: перерисовать орнамент для footer,

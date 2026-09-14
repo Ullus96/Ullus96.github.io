@@ -409,7 +409,8 @@ h2 {
 	padding-top: 6rem;
 }
 
-.tech__title-line {
+.tech__title-line,
+.title-line {
 	display: flex;
 	justify-content: space-between;
 }
@@ -681,6 +682,78 @@ h2 {
 .projects__footer-uptime-title {
 	font-size: 1.4rem;
 	line-height: 1;
+}
+
+/* ======= */
+/* CONTACT */
+/* ======= */
+.contact__container {
+	padding: 6rem 0 15rem;
+}
+
+.contact__wrapper {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	margin-top: 2rem;
+	font-family: var(--f-fira);
+}
+
+.contact__left-col {
+	grid-column: 1/10;
+}
+
+.contact__ticket {
+	grid-column: 10/-1;
+	background-color: var(--color-light);
+}
+
+/* === */
+.contact__content {
+	padding: 0.8rem 1.2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.2rem;
+
+	border-top: var(--ui-border-gray-dark);
+	border-left: var(--ui-border-gray-dark);
+	border-bottom: var(--ui-border-gray-dark);
+}
+
+.contact__links-title {
+	font-family: var(--f-fira);
+	font-weight: 400;
+}
+
+.contact__cards-wrapper {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 1.2rem;
+}
+
+.contact__card {
+	display: flex;
+	gap: 1.6rem;
+	flex: 1 1 calc(50% - 1.2rem);
+	padding: 1.2rem 1.6rem;
+	background-color: var(--color-light);
+	color: var(--color-dark);
+}
+
+.contact__card-logo {
+	width: 5rem;
+	aspect-ratio: 1/1;
+}
+
+.contact__card-text {
+	display: flex;
+	flex-direction: column;
+	gap: 0.8rem;
+	flex: 1 1 auto;
+}
+
+.contact__card-btn {
+	text-align: center;
 }
 
 /* =========== */

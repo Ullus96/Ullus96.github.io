@@ -702,6 +702,7 @@ h2 {
 
 .contact__left-col {
 	grid-column: 1/10;
+	align-self: center;
 }
 
 .contact__ticket {
@@ -754,8 +755,86 @@ h2 {
 	flex: 1 1 auto;
 }
 
-.contact__card-btn {
+.contact__card-btn,
+.contact__ticket-btn {
 	text-align: center;
+}
+
+.contact__ticket {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	padding: 0.8rem 0;
+	color: var(--color-dark);
+
+	& > * {
+		padding: 0 1.2rem;
+	}
+}
+
+.contact__ticket-title {
+	display: flex;
+	flex-direction: column;
+}
+
+.contact__ticket-to {
+	font-weight: 700;
+}
+
+.contact__ticket-text {
+	display: flex;
+	flex-direction: column;
+	gap: 0.8rem;
+}
+
+.contact__ticket-text-row {
+	display: flex;
+	gap: 1ch;
+	justify-content: space-between;
+}
+
+.contact__ticket-text-right {
+	text-align: right;
+}
+
+.contact__ticket-btn {
+	display: block;
+	line-height: 1;
+	text-wrap: pretty;
+}
+
+.contact__ticket-footer {
+	display: flex;
+	flex-direction: column;
+	gap: 1.6rem;
+	border-top: 1px solid var(--color-dark);
+	padding: 1.6rem 1.2rem 0;
+}
+
+.contact__trail-container {
+	display: flex;
+	flex-wrap: nowrap;
+}
+
+.contact__trail-main {
+	display: flex;
+	flex-direction: column;
+	line-height: 1;
+	padding: 0.8rem 4.8rem 0.8rem 1.2rem;
+
+	background-color: var(--color-dark);
+	color: var(--color-light);
+	font-size: 1.2rem;
+}
+
+.contact__ticket-bottom {
+	display: flex;
+	justify-content: space-between;
+}
+
+.contact__ticket-decorative-text {
+	font-size: 1.2rem;
+	color: var(--color-gray-light);
 }
 
 /* =========== */

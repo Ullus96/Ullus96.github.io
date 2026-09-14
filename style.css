@@ -648,6 +648,8 @@ h2 {
 .projects__footer-image-container {
 	padding: 0.8rem 1.2rem;
 	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
 }
 
 .projects__footer-text-container {

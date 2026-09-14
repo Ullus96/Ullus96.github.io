@@ -31,7 +31,7 @@
 					</ul>
 				</nav>
 				<div class="header__extra">
-					<button class="btn header__translate-btn">
+					<button id="lang-toggle" class="btn header__translate-btn">
 						<svg
 							class="header__btn-icon"
 							width="24"
@@ -48,7 +48,7 @@
 								stroke-linejoin="round"
 							/>
 						</svg>
-						<span id="switch-to-language">RU</span>
+						<span id="lang-switch-to">RU</span>
 					</button>
 					<img
 						src="./assets/bar-code_light-36h.svg"
@@ -62,8 +62,16 @@
 		<section class="container hero">
 			<div class="hero__main-container">
 				<h1 class="hero__title">
-					<span class="hero__title-row hero__title-row--first">Frontend</span>
-					<span class="hero__title-row hero__title-row--second">Developer</span>
+					<span
+						class="hero__title-row hero__title-row--first"
+						data-i18n="hero.frontend"
+						>Frontend</span
+					>
+					<span
+						class="hero__title-row hero__title-row--second"
+						data-i18n="hero.developer"
+						>Developer</span
+					>
 				</h1>
 				<div class="hero__about" id="about">
 					<p class="hero__line">Я <span>Никита</span>.</p>

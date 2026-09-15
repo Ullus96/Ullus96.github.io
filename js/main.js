@@ -28,6 +28,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 	);
 	let currentCounter = document.querySelector('.projects__counter--current');
 
+	const projectElements = document.querySelectorAll(
+		'article.projects__right-col-main',
+	);
+	let activeProject = document.querySelector(
+		'.projects__right-col-main--active',
+	);
+
 	const breadcrumbsTitle = document.querySelector(
 		'.projects__breadcrumbs-project',
 	);
@@ -48,10 +55,16 @@ document.addEventListener('DOMContentLoaded', async () => {
 		btn.addEventListener('click', () => {
 			if (activeBtn !== btn) {
 				activeBtn.classList.remove('projects__item-btn--active');
+				activeProject.classList.remove('projects__right-col-main--active');
 			}
 
 			btn.classList.add('projects__item-btn--active');
 			activeBtn = btn;
+
+			projectElements[btnIndex].classList.add(
+				'projects__right-col-main--active',
+			);
+			activeProject = projectElements[btnIndex];
 
 			currentCounter.textContent = getZero(btnIndex + 1);
 			breadcrumbsTitle.textContent = btn.textContent;
@@ -61,7 +74,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 			// Добавляем window.location.hash?
 			// hashchange событие?
 			// Мб в state закинуть текущий активный элемент? И через него добавлять window.location.hash и hashchange
-			// Щелкаем видимость <article>
 			// С галереей как работаем? Новые файлы каждый раз монтируем? Думаю, да.
 		});
 	});

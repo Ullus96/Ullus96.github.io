@@ -635,8 +635,12 @@ h2 {
 
 .projects__right-col-main {
 	flex: 1 1 auto;
-	display: grid;
+	display: none;
 	grid-template-columns: repeat(10, 1fr);
+}
+
+.projects__right-col-main--active {
+	display: grid;
 }
 
 .projects__right-col-footer {

@@ -251,7 +251,44 @@
 							</div>
 						</div>
 
-						<div class="projects__right-col-main">
+						<!-- Fleet Management SPA -->
+						<article class="projects__right-col-main">
+							<div class="projects__gallery" data-i18n="proj.gallery.nda-error">
+								. // [GALLERY_MODULE] access error.<br />.... Project is under
+								NDA.
+							</div>
+							<div class="projects__summary">
+								<h4
+									class="projects__summary-title"
+									data-i18n="proj.sum.title-overview"
+								>
+									ОБЗОР
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="overview-container"
+									data-i18n="proj.fleet.overview"
+								>
+									<!-- <p>-</p> -->
+								</div>
+								<h4
+									class="projects__summary-title projects__summary-title--features"
+									data-i18n="proj.sum.title-features"
+								>
+									ВОЗМОЖНОСТИ
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="features-container"
+									data-i18n="proj.fleet.features"
+								>
+									<!-- <ul><li>-</li></ul> -->
+								</div>
+							</div>
+						</article>
+
+						<!-- Enlisted Stats -->
+						<article class="projects__right-col-main">
 							<div class="projects__gallery">
 								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
 							</div>
@@ -265,8 +302,23 @@
 								<div
 									class="projects__summary-text-container"
 									id="overview-container"
+									data-i18n="proj.enlisted.overview"
 								>
-									<p>-</p>
+									<p>
+										Веб-сервис для игроков Enlisted с калькулятором билдов и
+										трекером ивентов.
+									</p>
+									<p>
+										Активно использовался киберспортивной командой U45
+										приподготовке билдов к турниру
+										<a
+											href="https://www.reddit.com/r/enlistedgame/s/rExMd9f46D"
+											target="_blank"
+											rel="noopener"
+											>«Lords of Le Bre»</a
+										>
+										(1-е место).
+									</p>
 								</div>
 								<h4
 									class="projects__summary-title projects__summary-title--features"
@@ -277,9 +329,108 @@
 								<div
 									class="projects__summary-text-container"
 									id="features-container"
+									data-i18n="proj.enlisted.features"
 								>
 									<ul>
-										<li>-</li>
+										<li>
+											Интерактивный калькулятор на Vue 3 Composition API с
+											реактивной валидацией очков навыков и генерацией
+											уникальных URL-ссылок на билды.
+										</li>
+										<li>
+											Публичный каталог билдов с авторизацией через
+											FirebaseAuth, оценками и БД Firestore (Security Rules,
+											ролевой доступ и защита данных).
+										</li>
+										<li>
+											Клиентская оптимизация Firestore-запросов с помощью
+											кэширования профилей в localStorage
+											(Set/Timestamp-стратегия) и пагинации.
+										</li>
+										<li>
+											Трекер игровых событий с автоматическим перерасчетом
+											наград при пропущенных днях.
+										</li>
+									</ul>
+								</div>
+
+								<div class="projects__buttons-group">
+									<button
+										class="btn btn-primary btn--tall"
+										data-i18n="proj.open-website"
+									>
+										Открыть сайт
+									</button>
+									<button class="btn btn-secondary btn--tall">GitHub</button>
+								</div>
+							</div>
+						</article>
+
+						<!-- Odesskoye DK -->
+						<article class="projects__right-col-main">
+							<div class="projects__gallery">
+								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
+							</div>
+							<div class="projects__summary">
+								<h4
+									class="projects__summary-title"
+									data-i18n="proj.sum.title-overview"
+								>
+									ОБЗОР
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="overview-container"
+									data-i18n="proj.odesskino.overview"
+								>
+									<p>
+										Клиентский инструмент автоматизации для
+										<a
+											href="https://vk.ru/odess_kino"
+											target="_blank"
+											rel="noopener"
+											>Одесского ДК</a
+										>
+										(с.&nbsp;Одесское, Омская&nbsp;обл.)
+									</p>
+									<p>
+										Конвертирует таблицы расписания из
+										<a href="https://p24.app/" target="_blank" rel="noopener"
+											>CRM «Платформа 24»</a
+										>
+										в готовые графические афиши для соцсетей и печати.
+									</p>
+								</div>
+								<h4
+									class="projects__summary-title projects__summary-title--features"
+									data-i18n="proj.sum.title-features"
+								>
+									ВОЗМОЖНОСТИ
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="features-container"
+									data-i18n="proj.odesskino.features"
+								>
+									<ul>
+										<li>
+											Сокращение времени создания афиши с 40 до 2 минут за счет
+											автоматического парсинга .csv данных и их визуального
+											редактора.
+										</li>
+										<li>
+											Рендеринг итогового постера в Canvas (html2canvas) с
+											генерацией PNG изображения.
+										</li>
+										<li>
+											Гибкая настройка шрифтов, отступов, формата карточек,
+											контактных данных и ссылок, а так же, фильтрация нецелевых
+											мероприятий.
+										</li>
+										<li>
+											Полностью локальная обработка данных без отправки файлов
+											на сервер.
+										</li>
 									</ul>
 								</div>
 
@@ -299,7 +450,148 @@
 									</button>
 								</div>
 							</div>
-						</div>
+						</article>
+
+						<!-- Pathfinder 2e Combat Tracker -->
+						<article class="projects__right-col-main">
+							<div class="projects__gallery">
+								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
+							</div>
+							<div class="projects__summary">
+								<h4
+									class="projects__summary-title"
+									data-i18n="proj.sum.title-overview"
+								>
+									ОБЗОР
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="overview-container"
+									data-i18n="proj.pf.overview"
+								>
+									<p>Mobile-first SPA-трекер боя для системы Pathfinder 2e.</p>
+									<p>
+										Активно использовался Game Master'ами в клубе настольных игр
+										<a
+											href="https://vk.ru/nastolka55"
+											target="_blank"
+											rel="noopener"
+											>«Орден Двадцатигранника»</a
+										>.
+									</p>
+								</div>
+								<h4
+									class="projects__summary-title projects__summary-title--features"
+									data-i18n="proj.sum.title-features"
+								>
+									ВОЗМОЖНОСТИ
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="features-container"
+									data-i18n="proj.pf.features"
+								>
+									<ul>
+										<li>
+											Менеджер очереди ходов (Initiative Tracker) на Vue 3 с
+											циклической навигацией, счетчиком раундов и контролем
+											состояний персонажей.
+										</li>
+										<li>
+											Интерактивное управление характеристиками,
+											баффами/дебаффами и отслеживанием состояния в реальном
+											времени во время сессии.
+										</li>
+										<li>
+											Быстрое формирование и сохранение пресетов отрядов в
+											localStorage для мгновенного старта боевых сцен.
+										</li>
+									</ul>
+								</div>
+
+								<div class="projects__buttons-group">
+									<button
+										class="btn btn-primary btn--tall"
+										data-i18n="proj.open-website"
+									>
+										Открыть сайт
+									</button>
+									<button class="btn btn-secondary btn--tall">GitHub</button>
+								</div>
+							</div>
+						</article>
+
+						<!-- Habitica Timeliner -->
+						<article class="projects__right-col-main">
+							<div class="projects__gallery">
+								[GALLERY_MODULE] access error.<br />Module isn't connected yet.
+							</div>
+							<div class="projects__summary">
+								<h4
+									class="projects__summary-title"
+									data-i18n="proj.sum.title-overview"
+								>
+									ОБЗОР
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="overview-container"
+									data-i18n="proj.habitica.overview"
+								>
+									<p>
+										Браузерное расширение для геймифицированного таск-менеджера
+										<a
+											href="https://habitica.com/"
+											target="_blank"
+											rel="noopener"
+											>Habitica RPG</a
+										>
+										для визуализации повторяющихся задач на временной шкале.
+									</p>
+								</div>
+								<h4
+									class="projects__summary-title projects__summary-title--features"
+									data-i18n="proj.sum.title-features"
+								>
+									ВОЗМОЖНОСТИ
+								</h4>
+								<div
+									class="projects__summary-text-container"
+									id="features-container"
+									data-i18n="proj.habitica.features"
+								>
+									<ul>
+										<li>
+											Визуализация предстоящих задач с группировкой по дням и
+											поддержкой сложной цикличности
+											(daily/weekly/custom&nbsp;interval).
+										</li>
+										<li>
+											Безопасная интеграция с Habitica REST API через
+											авторизационные заголовки и локальное хранение токенов в
+											chrome.storage.local.
+										</li>
+										<li>Фильтрация задач в реальном времени.</li>
+									</ul>
+								</div>
+
+								<div class="projects__buttons-group">
+									<button
+										class="btn btn-primary btn--tall"
+										data-i18n="proj.open-website"
+									>
+										Открыть сайт
+									</button>
+									<button class="btn btn-secondary btn--tall">GitHub</button>
+									<button
+										class="btn btn-secondary btn--tall"
+										data-i18n="proj.download-csv"
+									>
+										Скачать образец .csv
+									</button>
+								</div>
+							</div>
+						</article>
 
 						<div class="projects__right-col-footer">
 							<div

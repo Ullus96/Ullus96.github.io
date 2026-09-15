@@ -2,6 +2,7 @@ import { initI18n, setLanguage } from './i18n.js';
 import { state } from './state.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
+	// I18n
 	await initI18n();
 
 	const btn = document.getElementById('lang-toggle');
@@ -19,6 +20,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 		});
 	}
 
+	// Projects
 	const projectBtns = document.querySelectorAll('.projects__item-btn');
 	let activeBtn = document.querySelector('.projects__item-btn--active');
 	document.querySelector('.projects__counter--total').textContent = getZero(
@@ -65,7 +67,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 	});
 
 	function getZero(val) {
-		if (!val) return;
+		if (!val) return '00';
 		return String(val).padStart(2, '0');
 	}
 });

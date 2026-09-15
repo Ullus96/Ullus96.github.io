@@ -1,21 +1,21 @@
 import { initI18n, setLanguage } from './i18n.js';
+import { state } from './state.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
 	await initI18n();
 
 	const btn = document.getElementById('lang-toggle');
-	const btnText = document.getElementById('lang-switch-to');
-	if (btnText) {
-		const current = localStorage.getItem('app_lang') || 'ru';
-		btnText.textContent = current.toUpperCase();
+	const btnNextLang = document.getElementById('lang-switch-to');
+
+	if (btnNextLang) {
+		const nextLang = state.nextLang || 'ru';
+		btnNextLang.textContent = nextLang.toUpperCase();
 	}
 
 	if (btn) {
 		btn.addEventListener('click', async () => {
-			const current = localStorage.getItem('app_lang') || 'ru';
-			const next = current === 'ru' ? 'en' : 'ru';
-			await setLanguage(next);
-			btnText.textContent = current.toUpperCase();
+			await setLanguage(state.nextLang);
+			btnNextLang.textContent = state.nextLang.toUpperCase();
 		});
 	}
 });

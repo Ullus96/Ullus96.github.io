@@ -1,4 +1,6 @@
-function getBrowserLanguage() {
+import { state } from './state.js';
+
+export function getBrowserLanguage() {
 	const lang = (navigator.language || navigator.userLanguage || 'en').slice(
 		0,
 		2,
@@ -7,8 +9,7 @@ function getBrowserLanguage() {
 }
 
 export async function initI18n() {
-	const currentLang = localStorage.getItem('app_lang') || getBrowserLanguage();
-	await setLanguage(currentLang);
+	await setLanguage(state.lang);
 }
 
 export async function setLanguage(lang) {
@@ -25,6 +26,7 @@ export async function setLanguage(lang) {
 
 		localStorage.setItem('app_lang', lang);
 		document.documentElement.lang = lang;
+		state.lang = lang;
 	} catch (err) {
 		console.error(`Ошибка загрузки локализации (${lang}):`, err);
 	}

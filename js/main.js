@@ -18,4 +18,54 @@ document.addEventListener('DOMContentLoaded', async () => {
 			btnNextLang.textContent = state.nextLang.toUpperCase();
 		});
 	}
+
+	const projectBtns = document.querySelectorAll('.projects__item-btn');
+	let activeBtn = document.querySelector('.projects__item-btn--active');
+	document.querySelector('.projects__counter--total').textContent = getZero(
+		projectBtns.length,
+	);
+	let currentCounter = document.querySelector('.projects__counter--current');
+
+	const breadcrumbsTitle = document.querySelector(
+		'.projects__breadcrumbs-project',
+	);
+	const stackLine = document.querySelector('.projects__tech-stack');
+
+	const projectStack = {
+		fleet: ['', ''],
+		enlisted: ['Vue 3', 'VueX', 'TypeScript', 'SCSS', 'Firestore'],
+		odesskino: ['Vue 3', 'VueX', 'Vuetify', 'TypeScript', 'html2canvas'],
+		pf: ['Vue 3', 'SCSS'],
+		habitica: ['JavaScript', 'Manifest V3', 'REST API', 'CSS'],
+	};
+
+	projectBtns.forEach((btn, btnIndex) => {
+		const id = btn.getAttribute('data-id');
+		console.log();
+
+		btn.addEventListener('click', () => {
+			if (activeBtn !== btn) {
+				activeBtn.classList.remove('projects__item-btn--active');
+			}
+
+			btn.classList.add('projects__item-btn--active');
+			activeBtn = btn;
+
+			currentCounter.textContent = getZero(btnIndex + 1);
+			breadcrumbsTitle.textContent = btn.textContent;
+			breadcrumbsTitle.setAttribute('data-i18n', btn.getAttribute('data-i18n'));
+			stackLine.textContent = `[${projectStack[id].join(' // ')}]`;
+
+			// Добавляем window.location.hash?
+			// hashchange событие?
+			// Мб в state закинуть текущий активный элемент? И через него добавлять window.location.hash и hashchange
+			// Щелкаем видимость <article>
+			// С галереей как работаем? Новые файлы каждый раз монтируем? Думаю, да.
+		});
+	});
+
+	function getZero(val) {
+		if (!val) return;
+		return String(val).padStart(2, '0');
+	}
 });

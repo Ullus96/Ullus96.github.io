@@ -24,7 +24,7 @@
 	"proj.fleet.features": "",
 
 	"proj.enlisted.title": "Enlisted Stats",
-	"proj.enlisted.overview": "<p>Веб-сервис для игроков Enlisted с калькулятором билдов и трекером ивентов.</p><p>Активно использовался киберспортивной командой U45 приподготовке билдов к турниру <a href=\"https://www.reddit.com/r/enlistedgame/s/rExMd9f46D\" target=\"_blank\" rel=\"noopener\">«Lords of Le Bre»</a> (1-е место).</p>",
+	"proj.enlisted.overview": "<p>Веб-сервис для игроков Enlisted с калькулятором билдов и трекером ивентов.</p><p>Активно использовался киберспортивной командой U45 при подготовке билдов к турниру <a href=\"https://www.reddit.com/r/enlistedgame/s/rExMd9f46D\" target=\"_blank\" rel=\"noopener\">«Lords of Le Bre»</a> (1-е место).</p>",
 	"proj.enlisted.features": "<ul><li>Интерактивный калькулятор на Vue 3 Composition API с реактивной валидацией очков навыков и генерацией уникальных URL-ссылок на билды.</li><li>Публичный каталог билдов с авторизацией через FirebaseAuth, оценками и БД Firestore (Security Rules, ролевой доступ и защита данных).</li><li>Клиентская оптимизация Firestore-запросов с помощью кэширования профилей в localStorage (Set/Timestamp-стратегия) и пагинации.</li><li>Трекер игровых событий с автоматическим перерасчетом наград при пропущенных днях.</li></ul>",
 
 	"proj.odesskino.title": "Генератор афиши для Одесского ДК",

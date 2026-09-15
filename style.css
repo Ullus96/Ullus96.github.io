@@ -739,6 +739,10 @@ h2 {
 	flex-wrap: wrap;
 }
 
+a.projects__button-link {
+	text-decoration: none;
+}
+
 /* = TABLE RIGHT FOOTER = */
 .projects__right-col-footer {
 	display: flex;

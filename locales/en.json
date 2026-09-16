@@ -45,6 +45,9 @@
 	"proj.open-website": "Open Website",
 	"proj.download-csv": "Download example .csv",
 
+	"gallery.prev": "PREV",
+	"gallery.next": "NEXT",
+
 	"soc.title": "Contact",
 	"soc.links-title": "Quick Contact Links",
 	"soc.card.hh": "[hh.ru Resume] > Profile",

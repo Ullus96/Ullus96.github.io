@@ -44,6 +44,9 @@
 	"proj.open-website": "Открыть сайт",
 	"proj.download-csv": "Скачать образец .csv",
 
+	"gallery.prev": "ПРЕД",
+	"gallery.next": "СЛЕД",
+
 	"soc.title": "Контакты",
 	"soc.links-title": "Быстрая связь",
 	"soc.card.hh": "[Резюме hh.ru] > Профиль",

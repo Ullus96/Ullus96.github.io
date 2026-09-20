@@ -5,7 +5,6 @@ const GALLERY_CONFIG = {
 	odesskino: 5,
 	pf: 3,
 	habitica: 2,
-	// project5: 3,
 };
 
 // ========== GALLERY ==========

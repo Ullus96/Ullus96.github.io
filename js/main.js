@@ -53,33 +53,75 @@ document.addEventListener('DOMContentLoaded', async () => {
 		habitica: ['JavaScript', 'Manifest V3', 'REST API', 'CSS'],
 	};
 
-	projectBtns.forEach((btn, btnIndex) => {
-		const id = btn.getAttribute('data-id');
-		console.log();
-
+	projectBtns.forEach((btn) => {
 		btn.addEventListener('click', () => {
-			if (activeBtn !== btn) {
-				activeBtn.classList.remove('projects__item-btn--active');
-				activeProject.classList.remove('projects__right-col-main--active');
-			}
-
-			btn.classList.add('projects__item-btn--active');
-			activeBtn = btn;
-
-			projectElements[btnIndex].classList.add(
-				'projects__right-col-main--active',
-			);
-			activeProject = projectElements[btnIndex];
-
-			currentCounter.textContent = getZero(btnIndex + 1);
-			breadcrumbsTitle.textContent = btn.textContent;
-			breadcrumbsTitle.setAttribute('data-i18n', btn.getAttribute('data-i18n'));
-			stackLine.textContent = `[${projectStack[id].join(' // ')}]`;
-
-			// Добавляем window.location.hash?
-			// hashchange событие?
-			// Мб в state закинуть текущий активный элемент? И через него добавлять window.location.hash и hashchange
-			// С галереей как работаем? Новые файлы каждый раз монтируем? Думаю, да.
+			const id = btn.getAttribute('data-id');
+			setActiveProject(id);
+			history.pushState(null, '', `#${id}`);
 		});
 	});
+
+	function setActiveProject(id) {
+		const btn = document.querySelector(`.projects__item-btn[data-id="${id}"]`);
+		if (!btn) return;
+
+		const btnIndex = Array.from(projectBtns).indexOf(btn);
+		const targetProject = projectElements[btnIndex];
+
+		if (!targetProject) return;
+
+		if (activeBtn) activeBtn.classList.remove('projects__item-btn--active');
+		if (activeProject)
+			activeProject.classList.remove('projects__right-col-main--active');
+
+		btn.classList.add('projects__item-btn--active');
+		activeBtn = btn;
+
+		targetProject.classList.add('projects__right-col-main--active');
+		activeProject = targetProject;
+
+		currentCounter.textContent = getZero(btnIndex + 1);
+		breadcrumbsTitle.textContent = btn.textContent;
+		breadcrumbsTitle.setAttribute(
+			'data-i18n',
+			btn.getAttribute('data-i18n') || '',
+		);
+
+		if (projectStack[id]) {
+			stackLine.textContent = `[${projectStack[id].join(' // ')}]`;
+		}
+	}
+
+	function scrollToProjects() {
+		const target = document.getElementById('projects');
+		if (!target) return;
+
+		const remInPx = parseFloat(
+			getComputedStyle(document.documentElement).fontSize,
+		);
+		const offsetPx = 9.4 * remInPx;
+
+		const elementPosition = target.getBoundingClientRect().top + window.scrollY;
+		const offsetPosition = elementPosition - offsetPx;
+
+		window.scrollTo({
+			top: offsetPosition,
+			behavior: 'smooth',
+		});
+	}
+
+	function initFromHash() {
+		const idFromHash = window.location.hash.substring(1);
+
+		if (idFromHash && idFromHash in projectStack) {
+			setActiveProject(idFromHash);
+
+			requestAnimationFrame(() => {
+				scrollToProjects();
+			});
+		}
+	}
+
+	initFromHash();
+	window.addEventListener('popstate', initFromHash);
 });

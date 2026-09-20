@@ -1,3 +1,5 @@
+import { TextScramble } from './textScramble.js';
+
 export function initAnimations() {
 	gsap.registerPlugin(ScrollTrigger);
 
@@ -49,4 +51,39 @@ export function initAnimations() {
 
 	logo.addEventListener('mousemove', activateMagneto);
 	logo.addEventListener('mouseleave', resetMagneto);
+
+	// Scramble Text
+	const combinedChars =
+		'█▓▒░░░■□▪▫▲△▼▽◆◇◈░▒▓░▒░▒▒▓❖⊕⊗§¶¤‡†!<>-_\\/[]{}—=+*^?#_';
+	const words = [
+		'TRANQUILO',
+		'SILENCIO',
+		'LÓGICA',
+		'MENTE',
+		'FUTURO',
+		'txssxrct_',
+		'NÚCLEO',
+		'TIERRA',
+		'TIEMPO',
+		'EQUILIBRIO',
+	];
+
+	const el = document.querySelector('#scramble-text');
+	const fx = new TextScramble(el, combinedChars);
+
+	const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+	async function startScrambleLoop() {
+		let index = 0;
+		while (true) {
+			// Случайная задержка от 2.5 до 8 секунд
+			const delay = Math.floor(Math.random() * (8000 - 2500 + 1)) + 2500;
+
+			await sleep(delay);
+			index = (index + 1) % words.length;
+			await fx.setText(words[index]);
+		}
+	}
+
+	startScrambleLoop();
 }

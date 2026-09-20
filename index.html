@@ -291,6 +291,7 @@
 
 						<!-- Enlisted Stats -->
 						<article
+							id="enlisted"
 							class="projects__right-col-main projects__right-col-main--active"
 						>
 							<div class="projects__gallery">
@@ -302,12 +303,25 @@
 									>
 								</div>
 								<div class="projects__gallery-main-panel">
-									<button class="btn projects__gallery-screen">
-										<img
-											src="./assets/projects/enlisted-1.jpg"
-											alt=""
-											class="projects__gallery-image"
-										/>
+									<button
+										class="btn projects__gallery-screen"
+										aria-label="Открыть галерею проекта Enlisted"
+									>
+										<picture class="projects__gallery-picture">
+											<source
+												srcset="./assets/projects/enlisted/enlisted-1.avif"
+												type="image/avif"
+											/>
+											<source
+												srcset="./assets/projects/enlisted/enlisted-1.webp"
+												type="image/webp"
+											/>
+											<img
+												src="./assets/projects/enlisted/enlisted-1.jpg"
+												alt="Таблица Enlisted со сборками сообщества"
+												class="projects__gallery-image"
+											/>
+										</picture>
 									</button>
 									<div class="projects__buttons-wrapper">
 										<button class="project__buttons-control-wrapper">
@@ -327,23 +341,11 @@
 										</div>
 										<div class="projects__buttons-circles-wrapper">
 											<button class="project__buttons-control-wrapper">
-												<div class="project__buttons-control-text">1</div>
-												<div class="project__buttons-control-button-wrapper">
-													<div class="project__buttons-control-rect"></div>
-												</div>
-											</button>
-											<button class="project__buttons-control-wrapper">
 												<div
 													class="project__buttons-control-text project__buttons-control-text--active"
 												>
-													2
+													1
 												</div>
-												<div class="project__buttons-control-button-wrapper">
-													<div class="project__buttons-control-rect"></div>
-												</div>
-											</button>
-											<button class="project__buttons-control-wrapper">
-												<div class="project__buttons-control-text">3</div>
 												<div class="project__buttons-control-button-wrapper">
 													<div class="project__buttons-control-rect"></div>
 												</div>
@@ -907,5 +909,47 @@
 			</div>
 			<div class="footer__ornament"></div>
 		</footer>
+
+		<dialog class="gallery-modal" id="gallery-modal">
+			<button
+				class="gallery-modal__nav gallery-modal__nav--prev"
+				type="button"
+				aria-label="Предыдущая"
+				data-i18n="gallery.prev"
+			>
+				ПРЕД
+			</button>
+			<button
+				class="gallery-modal__nav gallery-modal__nav--next"
+				type="button"
+				aria-label="Следующая"
+				data-i18n="gallery.next"
+			>
+				СЛЕД
+			</button>
+			<div class="gallery-modal__overlay" data-close-gallery></div>
+
+			<div class="gallery-modal__content">
+				<button
+					class="gallery-modal__close"
+					type="button"
+					aria-label="Закрыть галерею"
+					data-close-gallery
+				>
+					<span></span>
+					<span></span>
+				</button>
+
+				<div class="gallery-modal__image-wrapper">
+					<picture class="gallery-modal__picture"> </picture>
+				</div>
+
+				<div class="gallery-modal__counter">
+					<span class="gallery-modal__current">1</span>
+					<span class="gallery-modal__separator">/</span>
+					<span class="gallery-modal__total">5</span>
+				</div>
+			</div>
+		</dialog>
 	</body>
 </html>

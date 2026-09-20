@@ -2,11 +2,13 @@ import { initAnimations } from './animations.js';
 import { initI18n, setLanguage } from './i18n.js';
 import { state } from './state.js';
 import { getZero } from './utils.js';
+import { ProjectGallery } from './gallery.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
 	// I18n
 	await initI18n();
 	initAnimations();
+	new ProjectGallery();
 
 	const btn = document.getElementById('lang-toggle');
 	const btnNextLang = document.getElementById('lang-switch-to');

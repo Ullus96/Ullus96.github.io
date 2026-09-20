@@ -720,6 +720,7 @@ h2 {
 }
 
 .projects__gallery-screen {
+	cursor: zoom-in;
 	padding: 0.8rem;
 	background-color: var(--color-dark);
 	border-top: var(--ui-plastic-shadow);

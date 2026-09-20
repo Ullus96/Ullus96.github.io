@@ -1,6 +1,7 @@
 import { initAnimations } from './animations.js';
 import { initI18n, setLanguage } from './i18n.js';
 import { state } from './state.js';
+import { getZero } from './utils.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
 	// I18n
@@ -79,9 +80,4 @@ document.addEventListener('DOMContentLoaded', async () => {
 			// С галереей как работаем? Новые файлы каждый раз монтируем? Думаю, да.
 		});
 	});
-
-	function getZero(val) {
-		if (!val) return '00';
-		return String(val).padStart(2, '0');
-	}
 });

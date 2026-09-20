@@ -1,4 +1,5 @@
 import { TextScramble } from './textScramble.js';
+import { getZero } from './utils.js';
 
 export function initAnimations() {
 	gsap.registerPlugin(ScrollTrigger);
@@ -86,4 +87,29 @@ export function initAnimations() {
 	}
 
 	startScrambleLoop();
+
+	// System Uptime timer
+	const projectsFooterTime = document.querySelector(
+		'.projects__footer-uptime-time',
+	);
+	const [hh, mm, ss] = projectsFooterTime.textContent.split(':');
+	console.log(hh, mm, ss);
+
+	// random 15 min to 3 days 15 min
+	const randomizedDate = new Date(
+		new Date() -
+			(Math.floor(Math.random() * (260100000 - 900000 + 1)) + 900000),
+	);
+
+	setInterval(() => {
+		const diff = Date.now() - randomizedDate.getTime();
+
+		const totalSeconds = Math.floor(diff / 1000);
+		const hours = Math.floor(totalSeconds / 3600);
+		const minutes = Math.floor((totalSeconds % 3600) / 60);
+		const seconds = totalSeconds % 60;
+
+		const newTime = [getZero(hours), getZero(minutes), getZero(seconds)];
+		projectsFooterTime.textContent = newTime.join(':');
+	}, 1000);
 }

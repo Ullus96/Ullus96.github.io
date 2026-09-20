@@ -2,7 +2,7 @@
 // сколько картинок у каждого проекта
 const GALLERY_CONFIG = {
 	enlisted: 5,
-	// project2: 4,
+	odesskino: 5,
 	// project3: 6,
 	// project4: 3,
 	// project5: 3,

@@ -4,7 +4,7 @@ const GALLERY_CONFIG = {
 	enlisted: 5,
 	odesskino: 5,
 	pf: 3,
-	// project4: 3,
+	habitica: 2,
 	// project5: 3,
 };
 

@@ -1204,7 +1204,7 @@ a.projects__button-link {
 .gallery-modal__content {
 	position: relative;
 	z-index: 1;
-	width: min(144rem, 94vw);
+	width: min(fit-content, min(144rem, 94vw));
 	max-height: 92vh;
 	display: flex;
 	flex-direction: column;
@@ -1214,8 +1214,8 @@ a.projects__button-link {
 
 .gallery-modal__close {
 	position: absolute;
-	top: -3rem;
-	right: 0;
+	top: -4rem;
+	right: -4rem;
 	width: 4rem;
 	height: 4rem;
 	background: transparent;
@@ -1245,7 +1245,7 @@ a.projects__button-link {
 }
 
 .gallery-modal__image-wrapper {
-	width: 100%;
+	width: max(100%, fit-content);
 	max-height: 75vh;
 	display: flex;
 	align-items: center;

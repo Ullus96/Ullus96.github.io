@@ -1,9 +1,22 @@
 export function initAnimations() {
-	gsap.from('h2', {
-		duration: 1,
-		y: -50,
-		opacity: 0,
-		ease: 'power2.out',
+	gsap.registerPlugin(ScrollTrigger);
+
+	const sectionHeaders = document.querySelectorAll('h2');
+
+	sectionHeaders.forEach((entry) => {
+		gsap.from(entry, {
+			x: -50,
+			opacity: 0,
+			duration: 1,
+			ease: 'power2.out',
+			scrollTrigger: {
+				trigger: entry,
+				start: 'top 90%',
+				end: 'bottom 75%',
+				// markers: true,
+				scrub: true,
+			},
+		});
 	});
 
 	const logo = document.querySelector('.hero__logo');

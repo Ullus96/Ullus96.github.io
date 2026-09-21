@@ -430,7 +430,7 @@ h2 {
 	position: relative;
 	display: flex;
 	align-items: end;
-	padding-bottom: 6rem;
+	padding-bottom: 4rem;
 	padding-right: 2rem;
 	border-left: var(--ui-border-gray-dark);
 	border-right: var(--ui-border-gray-dark);
@@ -448,6 +448,12 @@ h2 {
 .hero__logo {
 	margin: 0 auto;
 	height: 10rem;
+}
+
+.hero__logo-wrapper {
+	margin: 0 auto;
+	padding: 3rem;
+	z-index: 10;
 }
 
 .hero__decorative-text {

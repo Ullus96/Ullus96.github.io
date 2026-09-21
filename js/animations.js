@@ -24,7 +24,7 @@ export function initAnimations() {
 	});
 
 	// Logo - magneto
-	const logo = document.querySelector('.hero__logo');
+	const logo = document.querySelector('.hero__logo-wrapper');
 
 	function activateMagneto(event) {
 		let boundBox = logo.getBoundingClientRect();
@@ -92,8 +92,6 @@ export function initAnimations() {
 	const projectsFooterTime = document.querySelector(
 		'.projects__footer-uptime-time',
 	);
-	const [hh, mm, ss] = projectsFooterTime.textContent.split(':');
-	console.log(hh, mm, ss);
 
 	// random 15 min to 3 days 15 min
 	const randomizedDate = new Date(

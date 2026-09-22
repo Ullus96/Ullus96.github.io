@@ -49,7 +49,7 @@
 
 	"soc.title": "Контакты",
 	"soc.links-title": "Быстрая связь",
-	"soc.card.hh": "[Резюме hh.ru] > Профиль",
+	"soc.card.hh": "<span class=\"contact__card-name\">[Резюме hh.ru] > </span>Профиль",
 	"soc.btn.write": "[НАПИСАТЬ]",
 	"soc.btn.open": "[ОТКРЫТЬ]",
 	"soc.btn.copy": "[СКОПИРОВАТЬ]",

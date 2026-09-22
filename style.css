@@ -1032,6 +1032,11 @@ a.projects__button-link {
 	flex: 1 1 auto;
 }
 
+.contact__card-name {
+	color: var(--color-gray-dark);
+	opacity: 0.8;
+}
+
 .contact__card-btn,
 .contact__ticket-btn {
 	text-align: center;

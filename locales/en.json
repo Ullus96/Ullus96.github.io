@@ -50,7 +50,7 @@
 
 	"soc.title": "Contact",
 	"soc.links-title": "Quick Contact Links",
-	"soc.card.hh": "[hh.ru Resume] > Profile",
+	"soc.card.hh": "<span class=\"contact__card-name\">[hh.ru Resume] > </span>Profile",
 	"soc.btn.write": "[MESSAGE]",
 	"soc.btn.open": "[OPEN]",
 	"soc.btn.copy": "[COPY]",

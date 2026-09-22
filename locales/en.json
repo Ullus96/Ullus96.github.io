@@ -3,7 +3,7 @@
 	"nav.projects": "Projects",
 	"nav.contact": "Contact",
 
-	"about.name": "Hi! I'm <span>Nikita</span>, Frontend Developer from St.Petersburg.",
+	"about.name": "Hi! I'm <span>Nikita Matveykov</span>, Frontend Developer from St.Petersburg.",
 	"about.exp": "I have over <span>5 years</span> of web development experience, including <span>1 year</span> of commercial experience.",
 	"about.stack": "Specializing in Vue 3, TypeScript, and SCSS.",
 

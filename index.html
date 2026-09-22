@@ -1132,12 +1132,14 @@
 									class="contact__card-logo"
 								/>
 								<div class="contact__card-text">
-									<p>[Telegram] > @<span id="data-1">username</span></p>
+									<p>[Telegram] > @<span data-text="tg">username</span></p>
 									<a
-										data-to="tg"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										target="_blank"
+										rel="noopener"
 										data-i18n="soc.btn.write"
+										data-link="tg"
 										>[НАПИСАТЬ]</a
 									>
 								</div>
@@ -1152,9 +1154,11 @@
 								<div class="contact__card-text">
 									<p data-i18n="soc.card.hh">[Резюме hh.ru] > Профиль</p>
 									<a
-										data-to="hh"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										target="_blank"
+										rel="noopener"
+										data-link="hh"
 										data-i18n="soc.btn.open"
 										>[ОТКРЫТЬ]</a
 									>
@@ -1168,11 +1172,13 @@
 									class="contact__card-logo"
 								/>
 								<div class="contact__card-text">
-									<p>[Github] > @<span id="data-2">profile</span></p>
+									<p>[Github] > @<span data-text="git">profile</span></p>
 									<a
-										data-to="github"
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										target="_blank"
+										rel="noopener"
+										data-link="git"
 										data-i18n="soc.btn.open"
 										>[ОТКРЫТЬ]</a
 									>
@@ -1186,14 +1192,15 @@
 									class="contact__card-logo"
 								/>
 								<div class="contact__card-text">
-									<p>[Email] > <span id="data-2">user@domain.com</span></p>
-									<a
-										data-to="email"
+									<p>[Email] > <span data-text="mail">user@domain.com</span></p>
+									<button
 										href="#"
 										class="btn btn-primary contact__card-btn"
+										data-mail="mail"
 										data-i18n="soc.btn.copy"
-										>[СКОПИРОВАТЬ]</a
 									>
+										[СКОПИРОВАТЬ]
+									</button>
 								</div>
 							</div>
 						</div>
@@ -1237,6 +1244,9 @@
 							id="pdf"
 							href="#"
 							class="btn btn--tall btn-primary contact__ticket-btn"
+							target="_blank"
+							rel="noopener"
+							data-link="cv"
 							data-i18n="soc.ticket.download-pdf"
 							>СКАЧАТЬ_CV // .PDF 2.4MB</a
 						>

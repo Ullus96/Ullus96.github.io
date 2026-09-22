@@ -124,4 +124,100 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 	initFromHash();
 	window.addEventListener('popstate', initFromHash);
+
+	// == at 102/encode
+	function decodeArray(encodedArray) {
+		const len = encodedArray.length;
+		const result = new Array(len);
+
+		let left = 0;
+		let right = len - 1;
+
+		for (let i = 0; i < len; i++) {
+			if (i % 2 === 0) {
+				result[left++] = encodedArray[i];
+			} else {
+				result[right--] = encodedArray[i];
+			}
+		}
+
+		return result.join('');
+	}
+
+	const obsOptions = {
+		root: null,
+		rootMargin: '50px 0px 0px 0px',
+		threshold: 0,
+	};
+
+	const obsCallback = (entries, observer) => {
+		// TODO: добавить ссылки на HH и CV
+		// prettier-ignore
+		const contacts = {
+			tg: {
+				text: ['u', 'v', 'l', 'e', 'l', 'd', 'u', '_', 's'],
+				link: ["h","v","t","e","t","d","p","_","s","s",":","u","/","l","/","l","t","u",".","/","m","e"],
+			},
+			git: {
+				text: ["U","6","l","9","l","s","u"],
+				link: ["h","6","t","9","t","s","p","u","s","l",":","l","/","U","/","/","g","m","i","o","t","c","h",".","u","b"]
+			},
+			hh: {
+				link: ['#'],
+			},
+			mail: {
+				text: ["u","u","l","r","l",".","u","a","s","y",".","@","d","v","e"],
+				mail: ["u","u","l","r","l",".","u","a","s","y",".","@","d","v","e"]
+			},
+			cv: {
+				link: ['#'],
+			},
+		}
+
+		entries.forEach((entry) => {
+			if (entry.isIntersecting) {
+				const container = entry.target;
+				const texts = container.querySelectorAll('[data-text]');
+				const links = container.querySelectorAll('[data-link]');
+				const mails = container.querySelectorAll('[data-mail]');
+
+				texts.forEach((element) => {
+					const id = element.dataset.text;
+					element.textContent = decodeArray(contacts[id].text);
+				});
+
+				links.forEach((element) => {
+					const id = element.dataset.link;
+					element.href = decodeArray(contacts[id].link);
+				});
+
+				mails.forEach((element) => {
+					const id = element.dataset.mail;
+					element.addEventListener('click', () => {
+						navigator.clipboard
+							.writeText(decodeArray(contacts[id].mail))
+							.then(() => {
+								element.textContent = '✓ [СКОПИРОВАНО]';
+								element.disabled = !element.disabled;
+							})
+							.then(
+								setTimeout(() => {
+									element.textContent = '[СКОПИРОВАТЬ]';
+									element.disabled = !element.disabled;
+								}, 3500),
+							);
+					});
+				});
+
+				observer.unobserve(container);
+			}
+		});
+	};
+
+	const observer = new IntersectionObserver(obsCallback, obsOptions);
+	const target = document.querySelector('.contact__container');
+
+	if (target) {
+		observer.observe(target);
+	}
 });

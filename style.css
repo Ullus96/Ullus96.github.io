@@ -149,6 +149,7 @@ h1 {
 
 h2 {
 	font-size: 4.8rem;
+	line-height: 1;
 
 	&::before {
 		content: '— ';
@@ -567,7 +568,7 @@ h2 {
 .hero__logo-wrapper {
 	margin: 0 auto;
 	padding: 3rem;
-	z-index: 10;
+	z-index: 5;
 }
 
 .hero__decorative-text {
@@ -761,6 +762,42 @@ h2 {
 .tech__skill-line--title {
 	text-transform: uppercase;
 	font-weight: 700;
+	white-space: nowrap;
+}
+
+/* ============= */
+/* Tech Adaptive */
+@media (width < 840px) {
+	.tech__skill-line {
+		display: flex;
+		flex-direction: column;
+		gap: 0.8rem;
+	}
+
+	.tech__skill-line--title {
+		white-space: wrap;
+	}
+
+	.tech__title-line {
+		gap: 1.6rem;
+	}
+}
+
+@media (width < 650px) {
+	h2 {
+		white-space: nowrap;
+		font-size: 3.2rem;
+	}
+
+	.tech__title-line {
+		align-items: center;
+	}
+}
+
+@media (width < 400px) {
+	h2 {
+		font-size: 2.8rem;
+	}
 }
 
 /* ======== */
@@ -1440,6 +1477,24 @@ a.projects__button-link {
 }
 .printer__element--yellow {
 	background-color: var(--printer-yellow);
+}
+
+@media (width < 840px) {
+	.printer {
+		width: 20rem;
+	}
+}
+
+@media (width < 650px) {
+	.printer {
+		width: 14rem;
+	}
+}
+
+@media (width < 400px) {
+	.printer {
+		display: none;
+	}
 }
 
 /* ========== GALLERY MODAL ========== */

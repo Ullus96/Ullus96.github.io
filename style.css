@@ -1170,6 +1170,40 @@ h2 {
 		text-decoration: underline;
 	}
 
+	.projects__summary-text-container {
+		& a {
+			position: relative;
+			color: #c6056a;
+			isolation: isolate;
+			text-decoration: underline;
+			transition: color 0.01s ease-in-out 0.06s;
+
+			&::before {
+				content: '';
+				position: absolute;
+				background-color: #c6056a;
+				left: -2px;
+				right: -2px;
+				bottom: 0;
+				top: -1px;
+				height: 0;
+				z-index: -1;
+				transition: height 0.12s ease-in-out;
+			}
+
+			@media (hover: hover) {
+				&:hover {
+					color: var(--color-light);
+					text-decoration: none;
+				}
+
+				&:hover::before {
+					height: calc(100% + 2px);
+				}
+			}
+		}
+	}
+
 	& ul {
 		margin: initial;
 		padding-left: 1em;

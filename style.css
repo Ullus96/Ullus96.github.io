@@ -619,10 +619,6 @@ h2 {
 		justify-content: end;
 	}
 
-	.header__extra {
-		gap: 3.2rem;
-	}
-
 	.header__menu {
 		position: absolute;
 		height: fit-content;
@@ -680,6 +676,8 @@ h2 {
 		border-left: none;
 		width: 100%;
 		justify-content: flex-end;
+		gap: 3.2rem;
+		padding: 0;
 	}
 
 	.hero__extra {
@@ -778,7 +776,8 @@ h2 {
 		white-space: wrap;
 	}
 
-	.tech__title-line {
+	.tech__title-line,
+	.contact__title-line {
 		gap: 1.6rem;
 	}
 }
@@ -789,7 +788,8 @@ h2 {
 		font-size: 3.2rem;
 	}
 
-	.tech__title-line {
+	.tech__title-line,
+	.contact__title-line {
 		align-items: center;
 	}
 }
@@ -1267,18 +1267,19 @@ a.projects__button-link {
 
 .contact__wrapper {
 	display: grid;
-	grid-template-columns: repeat(12, 1fr);
+	/* grid-template-columns: repeat(12, 1fr); */
+	grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
 	margin-top: 2rem;
 	font-family: var(--f-fira);
 }
 
 .contact__left-col {
-	grid-column: 1/10;
+	grid-column: 1/-4;
 	align-self: center;
 }
 
 .contact__ticket {
-	grid-column: 10/-1;
+	grid-column: -4/-1;
 	background-color: var(--color-light);
 }
 
@@ -1382,6 +1383,8 @@ a.projects__button-link {
 
 .contact__ticket-footer {
 	display: flex;
+	flex: 1 0 auto;
+	justify-content: space-between;
 	flex-direction: column;
 	gap: 1.6rem;
 	border-top: 1px solid var(--color-dark);
@@ -1415,6 +1418,50 @@ a.projects__button-link {
 	font-size: 1.2rem;
 	line-height: 1;
 	color: var(--color-gray-light);
+}
+
+/* ================ */
+/* Contact Adaptive */
+@media (width < 1240px) {
+	.contact__card {
+		flex: 1 1 100%;
+	}
+}
+
+@media (width < 840px) {
+	.contact__wrapper {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.contact__content {
+		border-right: var(--ui-border-gray-dark);
+	}
+}
+
+@media (width < 460px) {
+	.contact__card {
+		padding: 0.8rem 1.2rem;
+	}
+
+	.contact__card-logo {
+		width: 3.6rem;
+	}
+
+	.contact__card-text {
+		gap: 0.6rem;
+		font-size: 1.6rem;
+	}
+}
+
+@media (width < 370px) {
+	.contact__trail-container {
+		display: none;
+	}
+
+	.contact__ticket-decorative-text {
+		font-size: 1rem;
+	}
 }
 
 /* ====== */
@@ -1487,7 +1534,7 @@ a.projects__button-link {
 
 @media (width < 650px) {
 	.printer {
-		width: 14rem;
+		width: 12.6rem;
 	}
 }
 

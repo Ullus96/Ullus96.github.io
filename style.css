@@ -521,6 +521,7 @@ h2 {
 	position: relative;
 	text-align: right;
 	display: flex;
+	justify-content: end;
 	width: 100%;
 	padding: 3rem 2.4rem 1rem 2.4rem;
 	border-bottom: var(--ui-border-gray-dark);
@@ -679,6 +680,14 @@ h2 {
 		width: 100%;
 		justify-content: flex-end;
 	}
+
+	.hero__extra {
+		display: none;
+	}
+
+	.hero__main-container {
+		border-right: var(--ui-border-gray-dark);
+	}
 }
 
 @media (width < 650px) {
@@ -688,6 +697,34 @@ h2 {
 
 	.header__translate-btn {
 		padding: 0.6rem 0.8rem;
+	}
+
+	h1 {
+		font-size: clamp(2.5rem, 7.5vw + 2rem, 20rem);
+	}
+
+	.hero__main-container {
+		padding: 4rem 0 0;
+	}
+	.hero__title-row--first {
+		padding: 0 2.4rem 3rem 2.4rem;
+	}
+
+	.hero__title-row--second {
+		padding: 3rem 2.4rem;
+	}
+
+	.hero__about {
+		padding: 3.2rem 2.4rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.8rem;
+	}
+}
+
+@media (width < 400px) {
+	h1 {
+		font-size: clamp(2.5rem, 5.5vw + 2rem, 20rem);
 	}
 }
 

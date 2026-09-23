@@ -76,25 +76,27 @@
 						class="header__logo-cross"
 					/>
 				</a>
-				<nav class="nav">
-					<ul class="nav__list">
-						<li class="nav__item">
-							<a href="#about" class="nav__link" data-i18n="nav.about"
-								>Обо мне</a
-							>
-						</li>
-						<li class="nav__item">
-							<a href="#projects" class="nav__link" data-i18n="nav.projects"
-								>Проекты</a
-							>
-						</li>
-						<li class="nav__item">
-							<a href="#contact" class="nav__link" data-i18n="nav.contact"
-								>Связаться</a
-							>
-						</li>
-					</ul>
-				</nav>
+				<div class="header__menu" id="header-menu">
+					<nav class="nav">
+						<ul class="nav__list">
+							<li class="nav__item">
+								<a href="#about" class="nav__link" data-i18n="nav.about"
+									>Обо мне</a
+								>
+							</li>
+							<li class="nav__item">
+								<a href="#projects" class="nav__link" data-i18n="nav.projects"
+									>Проекты</a
+								>
+							</li>
+							<li class="nav__item">
+								<a href="#contact" class="nav__link" data-i18n="nav.contact"
+									>Связаться</a
+								>
+							</li>
+						</ul>
+					</nav>
+				</div>
 				<div class="header__extra">
 					<button id="lang-toggle" class="btn header__translate-btn">
 						<svg
@@ -120,6 +122,19 @@
 						alt="Decorative bar-code element"
 						class="header__bar-code"
 					/>
+
+					<button
+						class="header__burger"
+						id="burger-btn"
+						type="button"
+						aria-label="Toggle navigation"
+						aria-expanded="false"
+						aria-controls="header-menu"
+					>
+						<span class="header__burger-box">
+							<span class="header__burger-line"></span>
+						</span>
+					</button>
 				</div>
 			</div>
 		</header>

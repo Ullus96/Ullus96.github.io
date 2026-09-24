@@ -39,7 +39,6 @@
 	"proj.habitica.overview": "<p>Browser extension for the gamified task manager <a href=\"https://habitica.com/\" target=\"_blank\" rel=\"noopener\">Habitica RPG</a> to visualize recurring tasks on a timeline.</p>",
 	"proj.habitica.features": "<ul><li>Visualization of upcoming tasks grouped by day with support for complex recurrence patterns (daily/weekly/custom&nbsp;interval).</li><li>Secure Habitica REST API integration via authorization headers and local token storage in chrome.storage.local.</li><li>Real-time task filtering.</li></ul>",
 
-	"proj.gallery.nda-error": "",
 	"proj.sum.title-overview": "OVERVIEW",
 	"proj.sum.title-features": "FEATURES",
 	"proj.open-website": "Open Website",

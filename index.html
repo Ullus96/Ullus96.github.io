@@ -342,36 +342,20 @@
 										>[screen:x0-acf81a]</span
 									>
 								</div>
-								<div
-									class="projects__gallery"
-									data-i18n="proj.gallery.nda-error"
-								>
-									. // [GALLERY_MODULE] access error.<br />.... Project is under
-									NDA.
-								</div>
 								<div class="projects__gallery-main-panel">
 									<button
+										disabled
 										class="btn projects__gallery-screen"
 										aria-label="Открыть галерею проекта Enlisted"
 									>
-										<picture class="projects__gallery-picture">
-											<source
-												srcset="./assets/projects/enlisted/enlisted-1.avif"
-												type="image/avif"
-											/>
-											<source
-												srcset="./assets/projects/enlisted/enlisted-1.webp"
-												type="image/webp"
-											/>
-											<img
-												src="./assets/projects/enlisted/enlisted-1.jpg"
-												alt="Таблица Enlisted со сборками сообщества"
-												class="projects__gallery-image"
-											/>
-										</picture>
+										<img
+											src="./assets/projects/fleet-nda.png"
+											alt="Fleet Non-Disclosure Agreement Placeholder"
+											class="projects__gallery-picture projects__gallery-nda"
+										/>
 									</button>
 									<div class="projects__buttons-wrapper">
-										<button class="project__buttons-control-wrapper">
+										<button class="project__buttons-control-wrapper" disabled>
 											<div
 												class="project__buttons-control-text project__buttons--prev"
 												data-i18n="gallery.prev"
@@ -387,11 +371,11 @@
 											<div class="project__buttons-divider-bottom"></div>
 										</div>
 										<div class="projects__buttons-circles-wrapper">
-											<button class="project__buttons-control-wrapper">
+											<button class="project__buttons-control-wrapper" disabled>
 												<div
 													class="project__buttons-control-text project__buttons-control-text--active"
 												>
-													1
+													×
 												</div>
 												<div class="project__buttons-control-button-wrapper">
 													<div class="project__buttons-control-rect"></div>
@@ -402,7 +386,7 @@
 											<div class="project__buttons-control-text"> </div>
 											<div class="project__buttons-divider-bottom"></div>
 										</div>
-										<button class="project__buttons-control-wrapper">
+										<button class="project__buttons-control-wrapper" disabled>
 											<div
 												class="project__buttons-control-text project__buttons--next"
 												data-i18n="gallery.next"

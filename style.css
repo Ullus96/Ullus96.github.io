@@ -1053,6 +1053,11 @@ h2 {
 	object-fit: contain;
 }
 
+.projects__gallery-nda {
+	width: auto;
+	object-fit: contain;
+}
+
 .projects__buttons-wrapper {
 	display: flex;
 }

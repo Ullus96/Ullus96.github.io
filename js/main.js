@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 	const stackLine = document.querySelector('.projects__tech-stack');
 
 	const projectStack = {
-		fleet: ['', ''],
+		fleet: ['Vue 3', 'TypeScript', 'Pinia', 'Vuetify', 'Socket.io'],
 		enlisted: ['Vue 3', 'VueX', 'TypeScript', 'SCSS', 'Firestore'],
 		odesskino: ['Vue 3', 'VueX', 'Vuetify', 'TypeScript', 'html2canvas'],
 		pf: ['Vue 3', 'SCSS'],

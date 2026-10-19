@@ -19,9 +19,9 @@
 
 	"proj.title": "Projects",
 
-	"proj.fleet.title": "Fleet Management SPA",
-	"proj.fleet.overview": "",
-	"proj.fleet.features": "",
+	"proj.fleet.title": "B2B Bike Rental Management CRM",
+	"proj.fleet.overview": "<p>An internal B2B CRM platform for a French company specializing in long-term bicycle and e-bike rentals for corporate clients.</p><p>Streamlines order and contract management, as well as fleet tracking and bicycle maintenance workflows.</p><p>Responsible for frontend development and backend API integration. Developed from scratch and extended after the initial release as part of a commercial project under NDA.</p>",
+	"proj.fleet.features": "<ul><li>Contract management with search, filtering, status tracking, and real-time updates.</li><li>Bicycle fleet inventory with filtering by model, type, city, and operational status.</li><li>Reception and maintenance interfaces for recording bicycle handovers and returns, as well as documenting repair outcomes.</li><li>REST API and Socket.io integration for data synchronization and real-time updates.</li><li>Runtime validation of incoming data with Zod to detect mismatches between actual API responses and expected data structures.</li></ul>",
 
 	"proj.enlisted.title": "Enlisted Stats",
 	"proj.enlisted.overview": "<p>Web service for Enlisted players featuring a build calculator and event tracker.</p><p>Actively used by the U45 esports team during build preparation for the <a href=\"https://www.reddit.com/r/enlistedgame/s/rExMd9f46D\" target=\"_blank\" rel=\"noopener\">«Lords of Le Bre»</a> tournament (1st place).</p>",

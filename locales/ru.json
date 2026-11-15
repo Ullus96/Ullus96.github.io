@@ -3,7 +3,7 @@
 	"nav.projects": "Проекты",
 	"nav.contact": "Связаться",
 
-	"about.name": "Я <span>Никита Матвейков</span>, Frontend разработчик из Санкт-Петербурга.",
+	"about.name": "Я <span>Никита Матвейков</span>, Frontend-разработчик из Санкт-Петербурга.",
 	"about.exp": "У меня более <span>5 лет</span> опыта в web-разработке, из них <span>1 год</span> - коммерческий.",
 	"about.stack": "Специализируюсь на Vue 3, TypeScript и SCSS.",
 

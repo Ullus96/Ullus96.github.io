@@ -52,6 +52,7 @@
 	"soc.card.hh": "<span class=\"contact__card-name\">[Резюме hh.ru] > </span>Профиль",
 	"soc.btn.write": "[НАПИСАТЬ]",
 	"soc.btn.open": "[ОТКРЫТЬ]",
+	"soc.btn.hh-open": "[ТРЕБУЕТСЯ_ДОСТУП]",
 	"soc.btn.copy": "[СКОПИРОВАТЬ]",
 	"soc.ticket.to": "КОМУ: РЕКРУТЕРУ",
 	"soc.ticket.status.title": "Статус:",

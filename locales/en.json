@@ -52,6 +52,7 @@
 	"soc.card.hh": "<span class=\"contact__card-name\">[hh.ru Resume] > </span>Profile",
 	"soc.btn.write": "[MESSAGE]",
 	"soc.btn.open": "[OPEN]",
+	"soc.btn.hh-open": "[ACCESS_REQUIRED]",
 	"soc.btn.copy": "[COPY]",
 	"soc.ticket.to": "TO: HR_SPECIALIST",
 	"soc.ticket.status.title": "Status:",

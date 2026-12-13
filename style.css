@@ -1487,12 +1487,26 @@ a.projects__button-link {
 }
 
 .contact__card {
+	position: relative;
 	display: flex;
 	gap: 1.6rem;
 	flex: 1 1 calc(50% - 1.2rem);
 	padding: 1.2rem 1.6rem;
 	background-color: var(--color-light);
 	color: var(--color-dark);
+}
+
+.contact__on-maintenance {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background: repeating-linear-gradient(
+		-55deg,
+		rgba(237, 237, 237, 0.35) 20px,
+		rgba(237, 237, 237, 0.35) 80px,
+		rgba(9, 9, 7, 0.35) 80px,
+		rgba(9, 9, 7, 0.35) 160px
+	);
 }
 
 .contact__card-logo {

@@ -1556,6 +1556,7 @@ a.projects__button-link {
 	display: flex;
 	flex-direction: column;
 	gap: 0.8rem;
+	margin-bottom: 3.6rem;
 }
 
 .contact__ticket-text-row {
